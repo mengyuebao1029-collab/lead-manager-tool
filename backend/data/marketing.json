@@ -1,0 +1,2852 @@
+{
+  "activities": [
+    {
+      "id": 1,
+      "name": "智链神州大会2026",
+      "category": "自办旗舰IP活动",
+      "status": "已完结",
+      "period": "2026-01",
+      "channel_key": "旗舰活动-智链神州大会",
+      "progress": 85,
+      "description": "智链神州大会2026——自办旗舰IP活动，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        2,
+        8
+      ],
+      "lead_count": 0,
+      "conversion_rate": 0
+    },
+    {
+      "id": 2,
+      "name": "生态伙伴大会春季场",
+      "category": "自办旗舰IP活动",
+      "status": "进行中",
+      "period": "2026-02",
+      "channel_key": "生态伙伴大会",
+      "progress": 72,
+      "description": "生态伙伴大会春季场——自办旗舰IP活动，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        1,
+        8
+      ],
+      "lead_count": 0,
+      "conversion_rate": 0
+    },
+    {
+      "id": 3,
+      "name": "CBE美妆展上海站",
+      "category": "行业专业展会",
+      "status": "进行中",
+      "period": "2026-03",
+      "channel_key": "行业展会-CBE美妆展",
+      "progress": 68,
+      "description": "CBE美妆展上海站——行业专业展会，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        4,
+        15
+      ],
+      "lead_count": 10,
+      "conversion_rate": 30.0
+    },
+    {
+      "id": 4,
+      "name": "CITE消费电子展",
+      "category": "行业专业展会",
+      "status": "进行中",
+      "period": "2026-04",
+      "channel_key": "行业展会-CITE电子展",
+      "progress": 55,
+      "description": "CITE消费电子展——行业专业展会，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        3,
+        15
+      ],
+      "lead_count": 0,
+      "conversion_rate": 0
+    },
+    {
+      "id": 5,
+      "name": "WAIC人工智能大会",
+      "category": "行业交流峰会",
+      "status": "筹备中",
+      "period": "2026-05",
+      "channel_key": "行业展会-WAIC世界人工智能大会",
+      "progress": 48,
+      "description": "WAIC人工智能大会——行业交流峰会，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        6,
+        11
+      ],
+      "lead_count": 0,
+      "conversion_rate": 0
+    },
+    {
+      "id": 6,
+      "name": "跨境物流行业峰会",
+      "category": "行业交流峰会",
+      "status": "筹备中",
+      "period": "2026-06",
+      "channel_key": "生态势能-行业协会联动",
+      "progress": 42,
+      "description": "跨境物流行业峰会——行业交流峰会，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        5,
+        11
+      ],
+      "lead_count": 0,
+      "conversion_rate": 0
+    },
+    {
+      "id": 7,
+      "name": "中国供应链博览会",
+      "category": "外部参会活动",
+      "status": "筹备中",
+      "period": "2026-01",
+      "channel_key": "生态势能-创新中心到访",
+      "progress": 38,
+      "description": "中国供应链博览会——外部参会活动，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        9,
+        14
+      ],
+      "lead_count": 0,
+      "conversion_rate": 0
+    },
+    {
+      "id": 8,
+      "name": "智慧物流白皮书发布",
+      "category": "自办旗舰IP活动",
+      "status": "筹备中",
+      "period": "2026-02",
+      "channel_key": "知识资产-白皮书下载",
+      "progress": 35,
+      "description": "智慧物流白皮书发布——自办旗舰IP活动，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        1,
+        2
+      ],
+      "lead_count": 0,
+      "conversion_rate": 0
+    },
+    {
+      "id": 9,
+      "name": "标杆案例集路演",
+      "category": "外部参会活动",
+      "status": "筹备中",
+      "period": "2026-03",
+      "channel_key": "知识资产-标杆案例集",
+      "progress": 30,
+      "description": "标杆案例集路演——外部参会活动，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        7,
+        14
+      ],
+      "lead_count": 19,
+      "conversion_rate": 10.5
+    },
+    {
+      "id": 10,
+      "name": "AAAA物流企业评级申报",
+      "category": "奖项资质申报",
+      "status": "已完结",
+      "period": "2026-04",
+      "channel_key": "生态引入-伙伴推荐",
+      "progress": 28,
+      "description": "AAAA物流企业评级申报——奖项资质申报，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [],
+      "lead_count": 0,
+      "conversion_rate": 0
+    },
+    {
+      "id": 11,
+      "name": "伙伴交叉销售沙龙",
+      "category": "行业交流峰会",
+      "status": "筹备中",
+      "period": "2026-05",
+      "channel_key": "生态引入-交叉销售",
+      "progress": 40,
+      "description": "伙伴交叉销售沙龙——行业交流峰会，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        5,
+        6
+      ],
+      "lead_count": 0,
+      "conversion_rate": 0
+    },
+    {
+      "id": 12,
+      "name": "美妆品牌私享会",
+      "category": "自办旗舰IP活动",
+      "status": "筹备中",
+      "period": "2026-06",
+      "channel_key": "生态引入-伙伴推荐",
+      "progress": 45,
+      "description": "美妆品牌私享会——自办旗舰IP活动，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        1,
+        2
+      ],
+      "lead_count": 34,
+      "conversion_rate": 17.6
+    },
+    {
+      "id": 13,
+      "name": "鞋服快反供应链论坛",
+      "category": "行业交流峰会",
+      "status": "筹备中",
+      "period": "2026-01",
+      "channel_key": "生态势能-行业协会联动",
+      "progress": 36,
+      "description": "鞋服快反供应链论坛——行业交流峰会，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        5,
+        6
+      ],
+      "lead_count": 18,
+      "conversion_rate": 22.2
+    },
+    {
+      "id": 14,
+      "name": "3C出海物流闭门会",
+      "category": "外部参会活动",
+      "status": "筹备中",
+      "period": "2026-02",
+      "channel_key": "行业展会-CITE电子展",
+      "progress": 32,
+      "description": "3C出海物流闭门会——外部参会活动，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        7,
+        9
+      ],
+      "lead_count": 13,
+      "conversion_rate": 15.4
+    },
+    {
+      "id": 15,
+      "name": "通信设备仓配研讨会",
+      "category": "行业专业展会",
+      "status": "已完结",
+      "period": "2026-03",
+      "channel_key": "行业展会-WAIC世界人工智能大会",
+      "progress": 26,
+      "description": "通信设备仓配研讨会——行业专业展会，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        3,
+        4
+      ],
+      "lead_count": 15,
+      "conversion_rate": 6.7
+    },
+    {
+      "id": 16,
+      "name": "进出口通关合规论坛",
+      "category": "外部参会活动",
+      "status": "规划中",
+      "period": "2026-04",
+      "channel_key": "生态引入-交叉销售",
+      "progress": 24,
+      "description": "进出口通关合规论坛——外部参会活动，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        7,
+        9
+      ],
+      "lead_count": 32,
+      "conversion_rate": 21.9
+    },
+    {
+      "id": 17,
+      "name": "海外仓运营公开课",
+      "category": "自办旗舰IP活动",
+      "status": "筹备中",
+      "period": "2026-05",
+      "channel_key": "知识资产-白皮书下载",
+      "progress": 22,
+      "description": "海外仓运营公开课——自办旗舰IP活动，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        1,
+        2
+      ],
+      "lead_count": 16,
+      "conversion_rate": 37.5
+    },
+    {
+      "id": 18,
+      "name": "商流一体化方案发布会",
+      "category": "自办旗舰IP活动",
+      "status": "进行中",
+      "period": "2026-06",
+      "channel_key": "旗舰活动-智链神州大会",
+      "progress": 50,
+      "description": "商流一体化方案发布会——自办旗舰IP活动，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        1,
+        2
+      ],
+      "lead_count": 19,
+      "conversion_rate": 15.8
+    },
+    {
+      "id": 19,
+      "name": "行业营销部客户日",
+      "category": "自办旗舰IP活动",
+      "status": "筹备中",
+      "period": "2026-01",
+      "channel_key": "生态伙伴大会",
+      "progress": 44,
+      "description": "行业营销部客户日——自办旗舰IP活动，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        1,
+        2
+      ],
+      "lead_count": 12,
+      "conversion_rate": 8.3
+    },
+    {
+      "id": 20,
+      "name": "供应链数智化峰会",
+      "category": "行业交流峰会",
+      "status": "筹备中",
+      "period": "2026-02",
+      "channel_key": "生态势能-创新中心到访",
+      "progress": 38,
+      "description": "供应链数智化峰会——行业交流峰会，覆盖重点行业客户触达与线索沉淀。",
+      "materials": {
+        "news_links": [],
+        "album_links": [],
+        "sop_links": [],
+        "docs": []
+      },
+      "retrospectives": [],
+      "surveys": [],
+      "alternative_ids": [
+        5,
+        6
+      ],
+      "lead_count": 12,
+      "conversion_rate": 25.0
+    }
+  ],
+  "participations": [
+    {
+      "id": 1,
+      "activity_id": 1,
+      "activity_name": "智链神州大会2026",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 2,
+      "activity_id": 1,
+      "activity_name": "智链神州大会2026",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 3,
+      "activity_id": 1,
+      "activity_name": "智链神州大会2026",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 4,
+      "activity_id": 1,
+      "activity_name": "智链神州大会2026",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 5,
+      "activity_id": 1,
+      "activity_name": "智链神州大会2026",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 6,
+      "activity_id": 1,
+      "activity_name": "智链神州大会2026",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-01-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 7,
+      "activity_id": 2,
+      "activity_name": "生态伙伴大会春季场",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 8,
+      "activity_id": 2,
+      "activity_name": "生态伙伴大会春季场",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 9,
+      "activity_id": 2,
+      "activity_name": "生态伙伴大会春季场",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 10,
+      "activity_id": 2,
+      "activity_name": "生态伙伴大会春季场",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 11,
+      "activity_id": 2,
+      "activity_name": "生态伙伴大会春季场",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 12,
+      "activity_id": 2,
+      "activity_name": "生态伙伴大会春季场",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-02-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 13,
+      "activity_id": 3,
+      "activity_name": "CBE美妆展上海站",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 2,
+      "converted_count": 0,
+      "lead_ids": [
+        55,
+        167
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 14,
+      "activity_id": 3,
+      "activity_name": "CBE美妆展上海站",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 3,
+      "converted_count": 0,
+      "lead_ids": [
+        38,
+        55,
+        120
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 15,
+      "activity_id": 3,
+      "activity_name": "CBE美妆展上海站",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 2,
+      "converted_count": 1,
+      "lead_ids": [
+        156,
+        188
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 16,
+      "activity_id": 3,
+      "activity_name": "CBE美妆展上海站",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        165
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 17,
+      "activity_id": 3,
+      "activity_name": "CBE美妆展上海站",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 2,
+      "converted_count": 1,
+      "lead_ids": [
+        100,
+        179
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 18,
+      "activity_id": 3,
+      "activity_name": "CBE美妆展上海站",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 1,
+      "converted_count": 1,
+      "lead_ids": [
+        170
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 19,
+      "activity_id": 4,
+      "activity_name": "CITE消费电子展",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 20,
+      "activity_id": 4,
+      "activity_name": "CITE消费电子展",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 21,
+      "activity_id": 4,
+      "activity_name": "CITE消费电子展",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 22,
+      "activity_id": 4,
+      "activity_name": "CITE消费电子展",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 23,
+      "activity_id": 4,
+      "activity_name": "CITE消费电子展",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 24,
+      "activity_id": 4,
+      "activity_name": "CITE消费电子展",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-04-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 25,
+      "activity_id": 5,
+      "activity_name": "WAIC人工智能大会",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 26,
+      "activity_id": 5,
+      "activity_name": "WAIC人工智能大会",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 27,
+      "activity_id": 5,
+      "activity_name": "WAIC人工智能大会",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 28,
+      "activity_id": 5,
+      "activity_name": "WAIC人工智能大会",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 29,
+      "activity_id": 5,
+      "activity_name": "WAIC人工智能大会",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 30,
+      "activity_id": 5,
+      "activity_name": "WAIC人工智能大会",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-05-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 31,
+      "activity_id": 6,
+      "activity_name": "跨境物流行业峰会",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 32,
+      "activity_id": 6,
+      "activity_name": "跨境物流行业峰会",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 33,
+      "activity_id": 6,
+      "activity_name": "跨境物流行业峰会",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 34,
+      "activity_id": 6,
+      "activity_name": "跨境物流行业峰会",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 35,
+      "activity_id": 6,
+      "activity_name": "跨境物流行业峰会",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 36,
+      "activity_id": 6,
+      "activity_name": "跨境物流行业峰会",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-06-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 37,
+      "activity_id": 7,
+      "activity_name": "中国供应链博览会",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 38,
+      "activity_id": 7,
+      "activity_name": "中国供应链博览会",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 39,
+      "activity_id": 7,
+      "activity_name": "中国供应链博览会",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 40,
+      "activity_id": 7,
+      "activity_name": "中国供应链博览会",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 41,
+      "activity_id": 7,
+      "activity_name": "中国供应链博览会",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 42,
+      "activity_id": 7,
+      "activity_name": "中国供应链博览会",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-01-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 43,
+      "activity_id": 8,
+      "activity_name": "智慧物流白皮书发布",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 44,
+      "activity_id": 8,
+      "activity_name": "智慧物流白皮书发布",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 45,
+      "activity_id": 8,
+      "activity_name": "智慧物流白皮书发布",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 46,
+      "activity_id": 8,
+      "activity_name": "智慧物流白皮书发布",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 47,
+      "activity_id": 8,
+      "activity_name": "智慧物流白皮书发布",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 48,
+      "activity_id": 8,
+      "activity_name": "智慧物流白皮书发布",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-02-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 49,
+      "activity_id": 9,
+      "activity_name": "标杆案例集路演",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 7,
+      "converted_count": 0,
+      "lead_ids": [
+        41,
+        66,
+        143,
+        152,
+        159,
+        175,
+        182
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 50,
+      "activity_id": 9,
+      "activity_name": "标杆案例集路演",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 2,
+      "converted_count": 0,
+      "lead_ids": [
+        123,
+        193
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 51,
+      "activity_id": 9,
+      "activity_name": "标杆案例集路演",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 2,
+      "converted_count": 2,
+      "lead_ids": [
+        124,
+        145
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 52,
+      "activity_id": 9,
+      "activity_name": "标杆案例集路演",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        158
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 53,
+      "activity_id": 9,
+      "activity_name": "标杆案例集路演",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 3,
+      "converted_count": 0,
+      "lead_ids": [
+        90,
+        136,
+        190
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 54,
+      "activity_id": 9,
+      "activity_name": "标杆案例集路演",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-03-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 55,
+      "activity_id": 10,
+      "activity_name": "AAAA物流企业评级申报",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 56,
+      "activity_id": 10,
+      "activity_name": "AAAA物流企业评级申报",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 57,
+      "activity_id": 10,
+      "activity_name": "AAAA物流企业评级申报",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 58,
+      "activity_id": 10,
+      "activity_name": "AAAA物流企业评级申报",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 59,
+      "activity_id": 10,
+      "activity_name": "AAAA物流企业评级申报",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 60,
+      "activity_id": 10,
+      "activity_name": "AAAA物流企业评级申报",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-04-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 61,
+      "activity_id": 11,
+      "activity_name": "伙伴交叉销售沙龙",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 62,
+      "activity_id": 11,
+      "activity_name": "伙伴交叉销售沙龙",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 63,
+      "activity_id": 11,
+      "activity_name": "伙伴交叉销售沙龙",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 64,
+      "activity_id": 11,
+      "activity_name": "伙伴交叉销售沙龙",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 65,
+      "activity_id": 11,
+      "activity_name": "伙伴交叉销售沙龙",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 66,
+      "activity_id": 11,
+      "activity_name": "伙伴交叉销售沙龙",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 0,
+      "converted_count": 0,
+      "lead_ids": [],
+      "participated_at": "2026-05-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 67,
+      "activity_id": 12,
+      "activity_name": "美妆品牌私享会",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 9,
+      "converted_count": 1,
+      "lead_ids": [
+        13,
+        20,
+        33,
+        47,
+        54,
+        72,
+        76,
+        137,
+        139
+      ],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 68,
+      "activity_id": 12,
+      "activity_name": "美妆品牌私享会",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 10,
+      "converted_count": 3,
+      "lead_ids": [
+        6,
+        10,
+        11,
+        14,
+        26,
+        31,
+        60,
+        97,
+        155,
+        181
+      ],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 69,
+      "activity_id": 12,
+      "activity_name": "美妆品牌私享会",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 1,
+      "converted_count": 1,
+      "lead_ids": [
+        153
+      ],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 70,
+      "activity_id": 12,
+      "activity_name": "美妆品牌私享会",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 4,
+      "converted_count": 0,
+      "lead_ids": [
+        5,
+        82,
+        129,
+        199
+      ],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 71,
+      "activity_id": 12,
+      "activity_name": "美妆品牌私享会",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 6,
+      "converted_count": 1,
+      "lead_ids": [
+        4,
+        7,
+        57,
+        67,
+        108,
+        131
+      ],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 72,
+      "activity_id": 12,
+      "activity_name": "美妆品牌私享会",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 2,
+      "converted_count": 0,
+      "lead_ids": [
+        27,
+        114
+      ],
+      "participated_at": "2026-06-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 73,
+      "activity_id": 13,
+      "activity_name": "鞋服快反供应链论坛",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 5,
+      "converted_count": 0,
+      "lead_ids": [
+        43,
+        63,
+        73,
+        99,
+        183
+      ],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 74,
+      "activity_id": 13,
+      "activity_name": "鞋服快反供应链论坛",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 2,
+      "converted_count": 1,
+      "lead_ids": [
+        96,
+        189
+      ],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 75,
+      "activity_id": 13,
+      "activity_name": "鞋服快反供应链论坛",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 3,
+      "converted_count": 1,
+      "lead_ids": [
+        68,
+        105,
+        186
+      ],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 76,
+      "activity_id": 13,
+      "activity_name": "鞋服快反供应链论坛",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        126
+      ],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 77,
+      "activity_id": 13,
+      "activity_name": "鞋服快反供应链论坛",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 4,
+      "converted_count": 1,
+      "lead_ids": [
+        71,
+        127,
+        133,
+        140
+      ],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 78,
+      "activity_id": 13,
+      "activity_name": "鞋服快反供应链论坛",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 1,
+      "converted_count": 1,
+      "lead_ids": [
+        198
+      ],
+      "participated_at": "2026-01-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 79,
+      "activity_id": 14,
+      "activity_name": "3C出海物流闭门会",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 4,
+      "converted_count": 0,
+      "lead_ids": [
+        37,
+        62,
+        173,
+        200
+      ],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 80,
+      "activity_id": 14,
+      "activity_name": "3C出海物流闭门会",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 2,
+      "converted_count": 1,
+      "lead_ids": [
+        48,
+        64
+      ],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 81,
+      "activity_id": 14,
+      "activity_name": "3C出海物流闭门会",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        141
+      ],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 82,
+      "activity_id": 14,
+      "activity_name": "3C出海物流闭门会",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 2,
+      "converted_count": 1,
+      "lead_ids": [
+        85,
+        104
+      ],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 83,
+      "activity_id": 14,
+      "activity_name": "3C出海物流闭门会",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        98
+      ],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 84,
+      "activity_id": 14,
+      "activity_name": "3C出海物流闭门会",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 2,
+      "converted_count": 0,
+      "lead_ids": [
+        173,
+        174
+      ],
+      "participated_at": "2026-02-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 85,
+      "activity_id": 15,
+      "activity_name": "通信设备仓配研讨会",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 2,
+      "converted_count": 0,
+      "lead_ids": [
+        40,
+        195
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 86,
+      "activity_id": 15,
+      "activity_name": "通信设备仓配研讨会",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 4,
+      "converted_count": 0,
+      "lead_ids": [
+        61,
+        74,
+        77,
+        184
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 87,
+      "activity_id": 15,
+      "activity_name": "通信设备仓配研讨会",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 3,
+      "converted_count": 1,
+      "lead_ids": [
+        51,
+        91,
+        147
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 88,
+      "activity_id": 15,
+      "activity_name": "通信设备仓配研讨会",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        87
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 89,
+      "activity_id": 15,
+      "activity_name": "通信设备仓配研讨会",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 2,
+      "converted_count": 0,
+      "lead_ids": [
+        79,
+        40
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 90,
+      "activity_id": 15,
+      "activity_name": "通信设备仓配研讨会",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 2,
+      "converted_count": 0,
+      "lead_ids": [
+        44,
+        138
+      ],
+      "participated_at": "2026-03-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 91,
+      "activity_id": 16,
+      "activity_name": "进出口通关合规论坛",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 10,
+      "converted_count": 5,
+      "lead_ids": [
+        15,
+        16,
+        17,
+        23,
+        25,
+        28,
+        29,
+        111,
+        134,
+        171
+      ],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 92,
+      "activity_id": 16,
+      "activity_name": "进出口通关合规论坛",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 5,
+      "converted_count": 0,
+      "lead_ids": [
+        1,
+        2,
+        19,
+        24,
+        80
+      ],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 93,
+      "activity_id": 16,
+      "activity_name": "进出口通关合规论坛",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        12
+      ],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 94,
+      "activity_id": 16,
+      "activity_name": "进出口通关合规论坛",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 3,
+      "converted_count": 0,
+      "lead_ids": [
+        9,
+        21,
+        187
+      ],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 95,
+      "activity_id": 16,
+      "activity_name": "进出口通关合规论坛",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 7,
+      "converted_count": 2,
+      "lead_ids": [
+        3,
+        8,
+        18,
+        22,
+        101,
+        117,
+        142
+      ],
+      "participated_at": "2026-04-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 96,
+      "activity_id": 16,
+      "activity_name": "进出口通关合规论坛",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        69
+      ],
+      "participated_at": "2026-04-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 97,
+      "activity_id": 17,
+      "activity_name": "海外仓运营公开课",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 2,
+      "converted_count": 2,
+      "lead_ids": [
+        45,
+        122
+      ],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 98,
+      "activity_id": 17,
+      "activity_name": "海外仓运营公开课",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 2,
+      "converted_count": 0,
+      "lead_ids": [
+        110,
+        157
+      ],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 99,
+      "activity_id": 17,
+      "activity_name": "海外仓运营公开课",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 4,
+      "converted_count": 2,
+      "lead_ids": [
+        130,
+        135,
+        149,
+        162
+      ],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 100,
+      "activity_id": 17,
+      "activity_name": "海外仓运营公开课",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 3,
+      "converted_count": 1,
+      "lead_ids": [
+        50,
+        56,
+        157
+      ],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 101,
+      "activity_id": 17,
+      "activity_name": "海外仓运营公开课",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 4,
+      "converted_count": 1,
+      "lead_ids": [
+        65,
+        110,
+        166,
+        176
+      ],
+      "participated_at": "2026-05-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 102,
+      "activity_id": 17,
+      "activity_name": "海外仓运营公开课",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        49
+      ],
+      "participated_at": "2026-05-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 103,
+      "activity_id": 18,
+      "activity_name": "商流一体化方案发布会",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 5,
+      "converted_count": 1,
+      "lead_ids": [
+        35,
+        36,
+        121,
+        169,
+        185
+      ],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 104,
+      "activity_id": 18,
+      "activity_name": "商流一体化方案发布会",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 5,
+      "converted_count": 1,
+      "lead_ids": [
+        58,
+        75,
+        148,
+        164,
+        177
+      ],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 105,
+      "activity_id": 18,
+      "activity_name": "商流一体化方案发布会",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 2,
+      "converted_count": 1,
+      "lead_ids": [
+        150,
+        36
+      ],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 106,
+      "activity_id": 18,
+      "activity_name": "商流一体化方案发布会",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 2,
+      "converted_count": 0,
+      "lead_ids": [
+        109,
+        185
+      ],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 107,
+      "activity_id": 18,
+      "activity_name": "商流一体化方案发布会",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        150
+      ],
+      "participated_at": "2026-06-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 108,
+      "activity_id": 18,
+      "activity_name": "商流一体化方案发布会",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 5,
+      "converted_count": 1,
+      "lead_ids": [
+        42,
+        53,
+        107,
+        161,
+        194
+      ],
+      "participated_at": "2026-06-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 109,
+      "activity_id": 19,
+      "activity_name": "行业营销部客户日",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 2,
+      "converted_count": 1,
+      "lead_ids": [
+        103,
+        132
+      ],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 110,
+      "activity_id": 19,
+      "activity_name": "行业营销部客户日",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 2,
+      "converted_count": 0,
+      "lead_ids": [
+        78,
+        119
+      ],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 111,
+      "activity_id": 19,
+      "activity_name": "行业营销部客户日",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 4,
+      "converted_count": 0,
+      "lead_ids": [
+        81,
+        88,
+        118,
+        146
+      ],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 112,
+      "activity_id": 19,
+      "activity_name": "行业营销部客户日",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        84
+      ],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 113,
+      "activity_id": 19,
+      "activity_name": "行业营销部客户日",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        172
+      ],
+      "participated_at": "2026-01-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 114,
+      "activity_id": 19,
+      "activity_name": "行业营销部客户日",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 2,
+      "converted_count": 1,
+      "lead_ids": [
+        132,
+        118
+      ],
+      "participated_at": "2026-01-15",
+      "yellow_count": 10,
+      "banned": true
+    },
+    {
+      "id": 115,
+      "activity_id": 20,
+      "activity_name": "供应链数智化峰会",
+      "sales_id": "sales_01",
+      "sales_name": "李明",
+      "unit": "自营物流产品营销部",
+      "lead_count": 3,
+      "converted_count": 2,
+      "lead_ids": [
+        89,
+        106,
+        168
+      ],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 116,
+      "activity_id": 20,
+      "activity_name": "供应链数智化峰会",
+      "sales_id": "sales_02",
+      "sales_name": "王芳",
+      "unit": "行业营销部",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        163
+      ],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 117,
+      "activity_id": 20,
+      "activity_name": "供应链数智化峰会",
+      "sales_id": "sales_03",
+      "sales_name": "赵强",
+      "unit": "供应链数智中心",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        92
+      ],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 118,
+      "activity_id": 20,
+      "activity_name": "供应链数智化峰会",
+      "sales_id": "sales_04",
+      "sales_name": "刘洋",
+      "unit": "商流产品营销部",
+      "lead_count": 1,
+      "converted_count": 0,
+      "lead_ids": [
+        102
+      ],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 119,
+      "activity_id": 20,
+      "activity_name": "供应链数智化峰会",
+      "sales_id": "sales_05",
+      "sales_name": "陈静",
+      "unit": "海外仓产品营销部",
+      "lead_count": 3,
+      "converted_count": 1,
+      "lead_ids": [
+        46,
+        125,
+        154
+      ],
+      "participated_at": "2026-02-15",
+      "yellow_count": 9,
+      "banned": true
+    },
+    {
+      "id": 120,
+      "activity_id": 20,
+      "activity_name": "供应链数智化峰会",
+      "sales_id": "sales_06",
+      "sales_name": "周磊",
+      "unit": "进出口产品营销部",
+      "lead_count": 2,
+      "converted_count": 0,
+      "lead_ids": [
+        94,
+        113
+      ],
+      "participated_at": "2026-02-15",
+      "yellow_count": 10,
+      "banned": true
+    }
+  ],
+  "suggestions": [],
+  "intel_news": [
+    {
+      "id": 1,
+      "industry": "美妆",
+      "type": "展会",
+      "title": "CBE中国美容博览会（上海）官网",
+      "summary": "亚洲最大美容展会之一，集中展示美妆品牌、供应链与跨境渠道资源，适合对接品牌方与仓配需求。",
+      "url": "https://www.cbeshanghai.com/",
+      "source": "CBE中国美容博览会",
+      "activity_hint": "CBE美妆展",
+      "date": "2026-02-06",
+      "heat": 84
+    },
+    {
+      "id": 2,
+      "industry": "美妆",
+      "type": "媒体",
+      "title": "国家统计局：化妆品类消费品零售数据",
+      "summary": "权威统计数据可研判美妆消费景气度，为区域仓配与促销备货提供参考。",
+      "url": "https://www.stats.gov.cn/",
+      "source": "国家统计局",
+      "activity_hint": "美妆",
+      "date": "2026-03-07",
+      "heat": 82
+    },
+    {
+      "id": 3,
+      "industry": "美妆",
+      "type": "政策",
+      "title": "国家药监局化妆品监管信息",
+      "summary": "化妆品生产流通监管政策与合规要求更新，冷链与质检仓储需求持续受关注。",
+      "url": "https://www.nmpa.gov.cn/",
+      "source": "国家药监局",
+      "activity_hint": "美妆",
+      "date": "2026-04-08",
+      "heat": 89
+    },
+    {
+      "id": 4,
+      "industry": "鞋服",
+      "type": "展会",
+      "title": "中国国际服装服饰博览会 CHIC",
+      "summary": "服装服饰行业大型专业展会，品牌方与渠道商集中，适合鞋服物流方案推介。",
+      "url": "https://www.chicfair.com/",
+      "source": "CHIC服装展",
+      "activity_hint": "鞋服",
+      "date": "2026-05-09",
+      "heat": 80
+    },
+    {
+      "id": 5,
+      "industry": "鞋服",
+      "type": "峰会",
+      "title": "中国纺织工业联合会新闻中心",
+      "summary": "纺织鞋服产业政策、行业运行与供应链趋势发布，关注柔性供应链与快反仓配。",
+      "url": "http://www.ctei.cn/",
+      "source": "中国纺织工业联合会",
+      "activity_hint": "鞋服",
+      "date": "2026-01-10",
+      "heat": 81
+    },
+    {
+      "id": 6,
+      "industry": "鞋服",
+      "type": "媒体",
+      "title": "商务部消费促进司工作动态",
+      "summary": "消费品以旧换新与促消费政策信息，关联鞋服零售与逆向物流需求。",
+      "url": "http://www.mofcom.gov.cn/",
+      "source": "商务部",
+      "activity_hint": "服饰",
+      "date": "2026-02-11",
+      "heat": 73
+    },
+    {
+      "id": 7,
+      "industry": "消费电子",
+      "type": "展会",
+      "title": "CITE 2026：TCL、海信、海尔等龙头集结亮相",
+      "summary": "第十四届中国电子信息博览会在深圳举办，AI电视、折叠笔电、裸眼3D显示等热点集中展示，消费电子仓配与峰值履约需求突出。",
+      "url": "https://www.citexpo.org/press_center/exhibition_ews/551",
+      "source": "CITE中国电子信息博览会",
+      "activity_hint": "CITE",
+      "date": "2026-03-12",
+      "heat": 95
+    },
+    {
+      "id": 8,
+      "industry": "消费电子",
+      "type": "媒体",
+      "title": "CITE2026：八大前沿热点引爆电子信息产业新机遇",
+      "summary": "AI终端、新型显示、全屋智能等方向成为展会焦点，产业链对高价值仓储与干线协同需求持续升温。",
+      "url": "https://www.citexpo.org/press_center/exhibition_ews/457",
+      "source": "CITE中国电子信息博览会",
+      "activity_hint": "消费电子",
+      "date": "2026-04-13",
+      "heat": 90
+    },
+    {
+      "id": 9,
+      "industry": "智能通讯",
+      "type": "峰会",
+      "title": "华为：5G-A × AI，加速迈入智能体互联网时代",
+      "summary": "MWC 2026 期间华为提出 5G-A 与 AI 深度融合，运营商向 AI 服务升级，智能体互联网带来万亿级产业空间。",
+      "url": "https://www.huawei.com/cn/news/2026/3/mwc-5ga-ai-agentic",
+      "source": "华为",
+      "activity_hint": "WAIC",
+      "date": "2026-05-14",
+      "heat": 93
+    },
+    {
+      "id": 10,
+      "industry": "智能通讯",
+      "type": "媒体",
+      "title": "中国移动 5G-A 超级上行启航，智赋 AI 产业",
+      "summary": "5G-A 超级上行峰值可达 1Gbps，已在多地规模试点，AI 与无线网络协同对仓配时效提出更高要求。",
+      "url": "https://www.huawei.com/cn/news/2026/4/5ga-super-uplink-launch",
+      "source": "华为",
+      "activity_hint": "智能",
+      "date": "2026-01-15",
+      "heat": 97
+    },
+    {
+      "id": 11,
+      "industry": "智能通讯",
+      "type": "媒体",
+      "title": "中国信息通信研究院新闻动态",
+      "summary": "信通院发布的行业研究报告与政策解读，5G与算力基础设施趋势权威。",
+      "url": "http://www.caict.ac.cn/",
+      "source": "中国信通院",
+      "activity_hint": "智能",
+      "date": "2026-02-16",
+      "heat": 78
+    },
+    {
+      "id": 12,
+      "industry": "其他行业",
+      "type": "政策",
+      "title": "中国物流与采购联合会要闻",
+      "summary": "物流业政策、景气指数与行业趋势发布，供应链数字化与仓网协同热点。",
+      "url": "http://www.chinawuliu.com.cn/",
+      "source": "中国物流与采购联合会",
+      "activity_hint": "物流",
+      "date": "2026-03-17",
+      "heat": 77
+    },
+    {
+      "id": 13,
+      "industry": "其他行业",
+      "type": "峰会",
+      "title": "中国国际供应链促进博览会",
+      "summary": "国家级供应链主题博览会，全球供应链服务商与制造企业对接平台。",
+      "url": "https://www.ciscce.com.cn/",
+      "source": "链博会",
+      "activity_hint": "供应链",
+      "date": "2026-04-18",
+      "heat": 81
+    },
+    {
+      "id": 14,
+      "industry": "其他行业",
+      "type": "展会",
+      "title": "中国国际进口博览会官网",
+      "summary": "国家级进口贸易展会，跨境商贸与保税物流需求集中展示。",
+      "url": "https://www.ciie.org/",
+      "source": "进博会",
+      "activity_hint": "进出口",
+      "date": "2026-05-19",
+      "heat": 81
+    }
+  ],
+  "generated_at": "2026-05-21T15:31:21.248822+00:00",
+  "intel_board": {
+    "columns": [
+      {
+        "industry": "美妆",
+        "items": [
+          {
+            "id": 1,
+            "industry": "美妆",
+            "type": "展会",
+            "title": "CBE中国美容博览会（上海）",
+            "summary": "亚洲大型美妆展会，品牌、供应链与跨境渠道集中展示。",
+            "url": "https://www.cbeshanghai.com/",
+            "source": "CBE",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 2,
+            "industry": "美妆",
+            "type": "峰会",
+            "title": "美妆供应链发展论坛（中商联）",
+            "summary": "美妆日化供应链协同与渠道效率议题，柔性仓配需求突出。",
+            "url": "http://www.cgcc.org.cn/",
+            "source": "中国商业联合会",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 3,
+            "industry": "美妆",
+            "type": "媒体",
+            "title": "国家统计局：化妆品类零售数据",
+            "summary": "权威消费数据研判美妆景气度，指导区域仓配与促销备货。",
+            "url": "https://www.stats.gov.cn/",
+            "source": "国家统计局",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 4,
+            "industry": "美妆",
+            "type": "媒体",
+            "title": "国家药监局化妆品公告",
+            "summary": "注册备案、抽检与监管动态，关联合规仓储与追溯。",
+            "url": "https://www.nmpa.gov.cn/",
+            "source": "国家药监局",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 5,
+            "industry": "美妆",
+            "type": "政策",
+            "title": "海关总署跨境电商监管政策",
+            "summary": "跨境美妆保税与退货监管政策，影响保税仓运营规则。",
+            "url": "http://www.customs.gov.cn/",
+            "source": "海关总署",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 6,
+            "industry": "美妆",
+            "type": "政策",
+            "title": "化妆品监督管理条例（国务院）",
+            "summary": "化妆品生产流通监管框架，冷链与全链路追溯要求明确。",
+            "url": "https://www.gov.cn/",
+            "source": "中国政府网",
+            "date": "2026-05-24"
+          }
+        ]
+      },
+      {
+        "industry": "鞋服",
+        "items": [
+          {
+            "id": 7,
+            "industry": "鞋服",
+            "type": "展会",
+            "title": "中国国际服装服饰博览会 CHIC",
+            "summary": "服装服饰专业展会，品牌与渠道商集中，鞋服物流方案推介窗口。",
+            "url": "https://www.chicfair.com/",
+            "source": "CHIC",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 8,
+            "industry": "鞋服",
+            "type": "峰会",
+            "title": "中国纺织工业联合会新闻",
+            "summary": "产业政策、运行数据与供应链趋势，柔性快反成焦点。",
+            "url": "http://www.ctei.cn/",
+            "source": "中国纺联",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 9,
+            "industry": "鞋服",
+            "type": "媒体",
+            "title": "商务部消费促进司动态",
+            "summary": "以旧换新与促消费政策，关联鞋服零售与逆向物流。",
+            "url": "http://www.mofcom.gov.cn/",
+            "source": "商务部",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 10,
+            "industry": "鞋服",
+            "type": "媒体",
+            "title": "中国纺织报官网",
+            "summary": "纺织鞋服行业权威媒体报道，覆盖供应链与品牌动态。",
+            "url": "http://www.ctanet.cn/",
+            "source": "中国纺织报",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 11,
+            "industry": "鞋服",
+            "type": "政策",
+            "title": "发改委扩大内需战略资讯",
+            "summary": "内需与消费政策动向，影响鞋服渠道库存与仓网布局。",
+            "url": "https://www.ndrc.gov.cn/",
+            "source": "国家发改委",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 12,
+            "industry": "鞋服",
+            "type": "政策",
+            "title": "工信部消费品工业司政策发布",
+            "summary": "纺织服装消费品政策导向与产业升级支持信息。",
+            "url": "https://www.miit.gov.cn/",
+            "source": "工信部",
+            "date": "2026-05-24"
+          }
+        ]
+      },
+      {
+        "industry": "消费电子",
+        "items": [
+          {
+            "id": 13,
+            "industry": "消费电子",
+            "type": "展会",
+            "title": "CITE 2026：龙头品牌集结深圳",
+            "summary": "中国电子信息博览会，AI终端、新型显示与3C供应链集中展示。",
+            "url": "https://www.citexpo.org/press_center/exhibition_ews/551",
+            "source": "CITE",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 14,
+            "industry": "消费电子",
+            "type": "峰会",
+            "title": "中国电子学会学术交流",
+            "summary": "电子信息技术峰会与论坛，关注高端仓配与供应链协同。",
+            "url": "https://www.cie.org.cn/",
+            "source": "中国电子学会",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 15,
+            "industry": "消费电子",
+            "type": "媒体",
+            "title": "CITE2026：八大前沿热点",
+            "summary": "AI终端、全屋智能等热点解读，产业链仓储干线需求升温。",
+            "url": "https://www.citexpo.org/press_center/exhibition_ews/457",
+            "source": "CITE",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 16,
+            "industry": "消费电子",
+            "type": "媒体",
+            "title": "中国电子报官网",
+            "summary": "消费电子行业权威媒体，覆盖产业新闻与供应链动态。",
+            "url": "http://www.cena.com.cn/",
+            "source": "中国电子报",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 17,
+            "industry": "消费电子",
+            "type": "政策",
+            "title": "工信部电子信息制造业公报",
+            "summary": "电子信息制造业运行数据与政策导向，高价值配件仓储受关注。",
+            "url": "https://www.miit.gov.cn/",
+            "source": "工信部",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 18,
+            "industry": "消费电子",
+            "type": "政策",
+            "title": "商务部电子产品以旧换新政策",
+            "summary": "消费电子以旧换新与回收政策，逆向物流链路升级。",
+            "url": "http://www.mofcom.gov.cn/",
+            "source": "商务部",
+            "date": "2026-05-24"
+          }
+        ]
+      },
+      {
+        "industry": "智能通讯",
+        "items": [
+          {
+            "id": 19,
+            "industry": "智能通讯",
+            "type": "展会",
+            "title": "世界人工智能大会 WAIC",
+            "summary": "全球AI顶级展会，终端、芯片与供应链企业齐聚。",
+            "url": "https://www.worldaic.com.cn/",
+            "source": "WAIC",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 20,
+            "industry": "智能通讯",
+            "type": "峰会",
+            "title": "中国移动5G-A超级上行大会",
+            "summary": "5G-A超级上行业务启航，AI与无线网络协同。",
+            "url": "https://www.huawei.com/cn/news/2026/4/5ga-super-uplink-launch",
+            "source": "华为",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 21,
+            "industry": "智能通讯",
+            "type": "媒体",
+            "title": "中国信通院新闻动态",
+            "summary": "5G、算力基础设施权威研究与政策解读。",
+            "url": "http://www.caict.ac.cn/",
+            "source": "中国信通院",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 22,
+            "industry": "智能通讯",
+            "type": "媒体",
+            "title": "工信部信息通信发展司发布",
+            "summary": "信息通信业运行与技术创新动态，关注网络基建物流。",
+            "url": "https://www.miit.gov.cn/",
+            "source": "工信部",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 23,
+            "industry": "智能通讯",
+            "type": "政策",
+            "title": "网信办数字经济政策发布",
+            "summary": "数字经济与数据要素政策，影响算力基础设施布局。",
+            "url": "https://www.cac.gov.cn/",
+            "source": "国家网信办",
+            "date": "2026-05-24"
+          },
+          {
+            "id": 24,
+            "industry": "智能通讯",
+            "type": "政策",
+            "title": "工信部5G规模化应用政策",
+            "summary": "5G应用规模化发展政策文件，带动终端仓配需求。",
+            "url": "https://www.miit.gov.cn/",
+            "source": "工信部",
+            "date": "2026-05-24"
+          }
+        ]
+      }
+    ],
+    "refreshed_at": "2026-05-24 00:00:00",
+    "total": 24
+  }
+}

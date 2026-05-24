@@ -1,0 +1,7250 @@
+[
+  {
+    "id": 1,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "孙浩",
+    "contact_title": "运营副总",
+    "company": "盛创实业有限公司",
+    "city": "天津",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "197****2057",
+    "phone_raw": "19739362057",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-06-01 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-06-01 22:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-01 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "孙浩",
+    "contact_title": "电商负责人",
+    "company": "云星实业有限公司",
+    "city": "上海",
+    "industry": "其他行业",
+    "business_unit": "行业营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "157****3755",
+    "phone_raw": "15784683755",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "终止",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-06-02 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-06-02 20:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-02 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "李娜",
+    "contact_title": "供应链总监",
+    "company": "智云商贸有限公司",
+    "city": "青岛",
+    "industry": "鞋服",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "174****5529",
+    "phone_raw": "17443285529",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_05",
+    "created_by": "admin",
+    "created_at": "2025-06-03 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-06-03 18:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-03 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "孙浩",
+    "contact_title": "采购总监",
+    "company": "华云商贸有限公司",
+    "city": "武汉",
+    "industry": "其他行业",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "184****1184",
+    "phone_raw": "18455281184",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "admin",
+    "created_at": "2025-06-04 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-06-04 16:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-04 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "张伟",
+    "contact_title": "物流经理",
+    "company": "星创商贸有限公司",
+    "city": "苏州",
+    "industry": "鞋服",
+    "business_unit": "商流产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "195****1021",
+    "phone_raw": "19508431021",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_04",
+    "created_by": "sales_04",
+    "created_at": "2025-06-05 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-06-05 14:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2026-05-21 09:27",
+        "user_name": "王刚",
+        "action": "跟进提醒",
+        "detail": "已向 刘洋 发送跟进提醒（线索 #5 星创商贸有限公司）"
+      },
+      {
+        "at": "2025-06-05 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "张伟",
+    "contact_title": "采购总监",
+    "company": "联创电子有限公司",
+    "city": "宁波",
+    "industry": "鞋服",
+    "business_unit": "行业营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "175****5319",
+    "phone_raw": "17567975319",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-06-06 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-06-06 12:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-06 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "张伟",
+    "contact_title": "总经理",
+    "company": "创智实业有限公司",
+    "city": "广州",
+    "industry": "美妆",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "191****5006",
+    "phone_raw": "19128955006",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-06-07 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-06-07 10:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-07 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "杨帆",
+    "contact_title": "采购总监",
+    "company": "星创服饰有限公司",
+    "city": "宁波",
+    "industry": "美妆",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "155****9686",
+    "phone_raw": "15588229686",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "终止",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-06-08 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-06-08 08:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-08 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "刘洋",
+    "contact_title": "电商负责人",
+    "company": "美华科技有限公司",
+    "city": "深圳",
+    "industry": "美妆",
+    "business_unit": "商流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "191****6488",
+    "phone_raw": "19155926488",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_04",
+    "created_by": "admin",
+    "created_at": "2025-06-09 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-06-09 06:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-09 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "李娜",
+    "contact_title": "运营副总",
+    "company": "云优服饰有限公司",
+    "city": "厦门",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "152****8741",
+    "phone_raw": "15235528741",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-06-10 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-06-10 04:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-10 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "陈晨",
+    "contact_title": "总经理",
+    "company": "达华服饰有限公司",
+    "city": "重庆",
+    "industry": "消费电子",
+    "business_unit": "行业营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "139****7672",
+    "phone_raw": "13935147672",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-06-11 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-06-11 02:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-11 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "刘洋",
+    "contact_title": "总经理",
+    "company": "星达贸易有限公司",
+    "city": "厦门",
+    "industry": "智能通讯",
+    "business_unit": "供应链数智中心",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "151****0593",
+    "phone_raw": "15181600593",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_03",
+    "created_by": "sales_03",
+    "created_at": "2025-06-12 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-06-12 00:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-12 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "李娜",
+    "contact_title": "运营副总",
+    "company": "联华商贸有限公司",
+    "city": "宁波",
+    "industry": "消费电子",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "188****3128",
+    "phone_raw": "18810303128",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-06-12 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-06-12 22:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-12 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "王磊",
+    "contact_title": "采购总监",
+    "company": "智盛服饰有限公司",
+    "city": "重庆",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "177****4310",
+    "phone_raw": "17782454310",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-06-13 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-06-13 20:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-13 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "刘洋",
+    "contact_title": "总经理",
+    "company": "星优美妆有限公司",
+    "city": "厦门",
+    "industry": "智能通讯",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "193****7517",
+    "phone_raw": "19388187517",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-06-14 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-06-14 18:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-14 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "孙浩",
+    "contact_title": "供应链总监",
+    "company": "联星供应链有限公司",
+    "city": "杭州",
+    "industry": "智能通讯",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "184****1305",
+    "phone_raw": "18448981305",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-06-15 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-06-15 16:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-15 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "刘洋",
+    "contact_title": "电商负责人",
+    "company": "创优美妆有限公司",
+    "city": "青岛",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "193****5276",
+    "phone_raw": "19305145276",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-06-16 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-06-16 14:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-16 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "刘洋",
+    "contact_title": "采购总监",
+    "company": "云星供应链有限公司",
+    "city": "南京",
+    "industry": "消费电子",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "131****5275",
+    "phone_raw": "13199915275",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-06-17 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-06-17 12:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-17 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "孙浩",
+    "contact_title": "物流经理",
+    "company": "星星美妆有限公司",
+    "city": "上海",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "194****4454",
+    "phone_raw": "19455184454",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-06-18 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-06-18 10:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-18 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "刘洋",
+    "contact_title": "供应链总监",
+    "company": "优星服饰有限公司",
+    "city": "上海",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "199****4863",
+    "phone_raw": "19918394863",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-06-19 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-06-19 08:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-19 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "王磊",
+    "contact_title": "物流经理",
+    "company": "华华服饰有限公司",
+    "city": "青岛",
+    "industry": "智能通讯",
+    "business_unit": "商流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "154****7359",
+    "phone_raw": "15424557359",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_04",
+    "created_by": "admin",
+    "created_at": "2025-06-20 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-06-20 06:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-20 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "孙浩",
+    "contact_title": "采购总监",
+    "company": "优联电子有限公司",
+    "city": "北京",
+    "industry": "美妆",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "137****6766",
+    "phone_raw": "13716396766",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "admin",
+    "created_at": "2025-06-21 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-06-21 04:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-21 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "李娜",
+    "contact_title": "运营副总",
+    "company": "华智电子有限公司",
+    "city": "厦门",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "135****6336",
+    "phone_raw": "13530256336",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "admin",
+    "created_at": "2025-06-22 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-06-22 02:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-22 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "赵敏",
+    "contact_title": "运营副总",
+    "company": "达达美妆有限公司",
+    "city": "厦门",
+    "industry": "消费电子",
+    "business_unit": "行业营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "152****6396",
+    "phone_raw": "15227186396",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "admin",
+    "created_at": "2025-06-23 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-06-23 00:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-23 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "赵敏",
+    "contact_title": "物流经理",
+    "company": "达达科技有限公司",
+    "city": "重庆",
+    "industry": "其他行业",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "184****0490",
+    "phone_raw": "18419280490",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-06-23 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-06-23 22:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-23 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "陈晨",
+    "contact_title": "电商负责人",
+    "company": "美智美妆有限公司",
+    "city": "广州",
+    "industry": "智能通讯",
+    "business_unit": "行业营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "157****1650",
+    "phone_raw": "15771641650",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-06-24 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-06-24 20:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-24 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "孙浩",
+    "contact_title": "物流经理",
+    "company": "华云服饰有限公司",
+    "city": "青岛",
+    "industry": "美妆",
+    "business_unit": "进出口产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "185****4666",
+    "phone_raw": "18583724666",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_06",
+    "created_by": "admin",
+    "created_at": "2025-06-25 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-06-25 18:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-25 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "刘洋",
+    "contact_title": "采购总监",
+    "company": "美盛美妆有限公司",
+    "city": "西安",
+    "industry": "鞋服",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "153****3364",
+    "phone_raw": "15384063364",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_01",
+    "created_by": "admin",
+    "created_at": "2025-06-26 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-06-26 16:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-26 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "陈晨",
+    "contact_title": "运营副总",
+    "company": "达星实业有限公司",
+    "city": "上海",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "131****5859",
+    "phone_raw": "13164035859",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-06-27 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-06-27 14:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-27 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "孙浩",
+    "contact_title": "采购总监",
+    "company": "美达科技有限公司",
+    "city": "天津",
+    "industry": "其他行业",
+    "business_unit": "进出口产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "183****2121",
+    "phone_raw": "18392322121",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-06-28 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-06-28 12:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-28 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "张伟",
+    "contact_title": "电商负责人",
+    "company": "星达科技有限公司",
+    "city": "厦门",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "131****1499",
+    "phone_raw": "13198061499",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-06-29 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-06-29 10:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-29 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "陈晨",
+    "contact_title": "供应链总监",
+    "company": "达创实业有限公司",
+    "city": "上海",
+    "industry": "鞋服",
+    "business_unit": "供应链数智中心",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "197****2991",
+    "phone_raw": "19799552991",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-06-30 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-06-30 08:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-06-30 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "王磊",
+    "contact_title": "物流经理",
+    "company": "创优服饰有限公司",
+    "city": "西安",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "178****0381",
+    "phone_raw": "17819550381",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-07-01 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-07-01 06:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-01 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "杨帆",
+    "contact_title": "物流经理",
+    "company": "联美商贸有限公司",
+    "city": "宁波",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "135****5604",
+    "phone_raw": "13588365604",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-07-02 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-07-02 04:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-02 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "张伟",
+    "contact_title": "供应链总监",
+    "company": "盛联实业有限公司",
+    "city": "西安",
+    "industry": "消费电子",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "195****3327",
+    "phone_raw": "19596043327",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-07-03 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-07-03 02:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-03 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "孙浩",
+    "contact_title": "电商负责人",
+    "company": "优美科技有限公司",
+    "city": "西安",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "192****4381",
+    "phone_raw": "19240674381",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_01",
+    "created_by": "admin",
+    "created_at": "2025-07-04 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-07-04 00:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-04 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "channel": "行业展会-CITE电子展",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "赵敏",
+    "contact_title": "总经理",
+    "company": "云美实业有限公司",
+    "city": "上海",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "176****8887",
+    "phone_raw": "17691458887",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-07-04 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-07-04 22:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-04 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "channel": "行业展会-CBE美妆展",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "赵敏",
+    "contact_title": "采购总监",
+    "company": "优云实业有限公司",
+    "city": "苏州",
+    "industry": "其他行业",
+    "business_unit": "行业营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "176****7165",
+    "phone_raw": "17646397165",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-07-05 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-07-05 20:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-05 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "王磊",
+    "contact_title": "总经理",
+    "company": "星创供应链有限公司",
+    "city": "天津",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "157****6792",
+    "phone_raw": "15743576792",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-07-06 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-07-06 18:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-06 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "孙浩",
+    "contact_title": "供应链总监",
+    "company": "优盛实业有限公司",
+    "city": "成都",
+    "industry": "智能通讯",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "178****1310",
+    "phone_raw": "17879591310",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-07-07 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-07-07 16:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-07 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "刘洋",
+    "contact_title": "电商负责人",
+    "company": "云达商贸有限公司",
+    "city": "深圳",
+    "industry": "智能通讯",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "185****2557",
+    "phone_raw": "18588922557",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-07-08 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-07-08 14:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-08 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "赵敏",
+    "contact_title": "电商负责人",
+    "company": "智优科技有限公司",
+    "city": "广州",
+    "industry": "美妆",
+    "business_unit": "进出口产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "188****2668",
+    "phone_raw": "18857232668",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_06",
+    "created_by": "sales_06",
+    "created_at": "2025-07-09 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-07-09 12:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-09 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "孙浩",
+    "contact_title": "总经理",
+    "company": "智创电子有限公司",
+    "city": "上海",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "135****5194",
+    "phone_raw": "13572775194",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-07-10 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-07-10 10:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-10 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "杨帆",
+    "contact_title": "电商负责人",
+    "company": "盛创供应链有限公司",
+    "city": "西安",
+    "industry": "消费电子",
+    "business_unit": "进出口产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "187****6796",
+    "phone_raw": "18797756796",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_06",
+    "created_by": "sales_06",
+    "created_at": "2025-07-11 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-07-11 08:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-11 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "刘洋",
+    "contact_title": "电商负责人",
+    "company": "星云贸易有限公司",
+    "city": "武汉",
+    "industry": "智能通讯",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "137****2051",
+    "phone_raw": "13762992051",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-07-12 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-07-12 06:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-12 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "channel": "生态势能-创新中心到访",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "陈晨",
+    "contact_title": "总经理",
+    "company": "华联科技有限公司",
+    "city": "杭州",
+    "industry": "美妆",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "135****6216",
+    "phone_raw": "13576396216",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-07-13 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-07-13 04:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-13 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "王磊",
+    "contact_title": "供应链总监",
+    "company": "智美商贸有限公司",
+    "city": "重庆",
+    "industry": "鞋服",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "156****5494",
+    "phone_raw": "15670335494",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-07-14 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-07-14 02:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-14 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "channel": "行业展会-CITE电子展",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "孙浩",
+    "contact_title": "电商负责人",
+    "company": "星优服饰有限公司",
+    "city": "西安",
+    "industry": "鞋服",
+    "business_unit": "行业营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "192****1484",
+    "phone_raw": "19253671484",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-07-15 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-07-15 00:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-15 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "孙浩",
+    "contact_title": "物流经理",
+    "company": "达星商贸有限公司",
+    "city": "青岛",
+    "industry": "美妆",
+    "business_unit": "进出口产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "192****5036",
+    "phone_raw": "19269625036",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_06",
+    "created_by": "sales_06",
+    "created_at": "2025-07-15 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-07-15 22:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-15 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "李娜",
+    "contact_title": "供应链总监",
+    "company": "创达供应链有限公司",
+    "city": "重庆",
+    "industry": "鞋服",
+    "business_unit": "商流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "155****1224",
+    "phone_raw": "15513061224",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_04",
+    "created_by": "sales_04",
+    "created_at": "2025-07-16 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-07-16 20:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-16 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "张伟",
+    "contact_title": "运营副总",
+    "company": "优星美妆有限公司",
+    "city": "重庆",
+    "industry": "鞋服",
+    "business_unit": "供应链数智中心",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "183****1069",
+    "phone_raw": "18394721069",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_03",
+    "created_by": "admin",
+    "created_at": "2025-07-17 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-07-17 18:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-17 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "channel": "行业展会-CITE电子展",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "王磊",
+    "contact_title": "电商负责人",
+    "company": "美华服饰有限公司",
+    "city": "厦门",
+    "industry": "鞋服",
+    "business_unit": "行业营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "157****6815",
+    "phone_raw": "15766676815",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-07-18 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-07-18 16:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-18 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "杨帆",
+    "contact_title": "电商负责人",
+    "company": "创智美妆有限公司",
+    "city": "广州",
+    "industry": "鞋服",
+    "business_unit": "进出口产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "151****9973",
+    "phone_raw": "15196779973",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_06",
+    "created_by": "sales_06",
+    "created_at": "2025-07-19 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-07-19 14:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-19 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "陈晨",
+    "contact_title": "采购总监",
+    "company": "星联贸易有限公司",
+    "city": "南京",
+    "industry": "消费电子",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "179****3190",
+    "phone_raw": "17991713190",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-07-20 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-07-20 12:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-20 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "channel": "行业展会-CBE美妆展",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "杨帆",
+    "contact_title": "总经理",
+    "company": "创华服饰有限公司",
+    "city": "苏州",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "158****7069",
+    "phone_raw": "15826197069",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-07-21 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-07-21 10:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-21 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "杨帆",
+    "contact_title": "总经理",
+    "company": "云优科技有限公司",
+    "city": "重庆",
+    "industry": "美妆",
+    "business_unit": "商流产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "177****6622",
+    "phone_raw": "17727666622",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_04",
+    "created_by": "sales_04",
+    "created_at": "2025-07-22 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-07-22 08:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-22 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "孙浩",
+    "contact_title": "电商负责人",
+    "company": "星创贸易有限公司",
+    "city": "广州",
+    "industry": "智能通讯",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "157****1453",
+    "phone_raw": "15795411453",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-07-23 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-07-23 06:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-23 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "刘洋",
+    "contact_title": "运营副总",
+    "company": "智创实业有限公司",
+    "city": "成都",
+    "industry": "其他行业",
+    "business_unit": "行业营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "182****3417",
+    "phone_raw": "18224683417",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-07-24 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-07-24 04:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-24 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "赵敏",
+    "contact_title": "电商负责人",
+    "company": "美优商贸有限公司",
+    "city": "杭州",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "187****1895",
+    "phone_raw": "18730651895",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-07-25 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-07-25 02:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-25 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "李娜",
+    "contact_title": "电商负责人",
+    "company": "联盛供应链有限公司",
+    "city": "北京",
+    "industry": "鞋服",
+    "business_unit": "行业营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "183****4015",
+    "phone_raw": "18353524015",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "admin",
+    "created_at": "2025-07-26 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-07-26 00:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-26 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "李娜",
+    "contact_title": "电商负责人",
+    "company": "云达科技有限公司",
+    "city": "北京",
+    "industry": "鞋服",
+    "business_unit": "行业营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "139****8439",
+    "phone_raw": "13984968439",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "admin",
+    "created_at": "2025-07-26 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-07-26 22:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-26 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "channel": "行业展会-CITE电子展",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "刘洋",
+    "contact_title": "运营副总",
+    "company": "云云供应链有限公司",
+    "city": "厦门",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "193****7809",
+    "phone_raw": "19320337809",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-07-27 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-07-27 20:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-27 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "陈晨",
+    "contact_title": "供应链总监",
+    "company": "美华电子有限公司",
+    "city": "北京",
+    "industry": "消费电子",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "152****7989",
+    "phone_raw": "15239577989",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "admin",
+    "created_at": "2025-07-28 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-07-28 18:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-28 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "channel": "行业展会-CITE电子展",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "张伟",
+    "contact_title": "供应链总监",
+    "company": "创盛贸易有限公司",
+    "city": "青岛",
+    "industry": "智能通讯",
+    "business_unit": "行业营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "132****5435",
+    "phone_raw": "13287095435",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "终止",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-07-29 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-07-29 16:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-29 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "李娜",
+    "contact_title": "采购总监",
+    "company": "盛云科技有限公司",
+    "city": "青岛",
+    "industry": "消费电子",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "176****5057",
+    "phone_raw": "17651085057",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-07-30 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-07-30 14:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-30 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "赵敏",
+    "contact_title": "采购总监",
+    "company": "美优实业有限公司",
+    "city": "上海",
+    "industry": "鞋服",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "131****0776",
+    "phone_raw": "13165310776",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-07-31 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-07-31 12:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-07-31 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "杨帆",
+    "contact_title": "采购总监",
+    "company": "达盛服饰有限公司",
+    "city": "南京",
+    "industry": "鞋服",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "132****7187",
+    "phone_raw": "13235497187",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-08-01 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-08-01 10:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-01 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "刘洋",
+    "contact_title": "采购总监",
+    "company": "优云商贸有限公司",
+    "city": "成都",
+    "industry": "美妆",
+    "business_unit": "供应链数智中心",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "138****2685",
+    "phone_raw": "13802992685",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_03",
+    "created_by": "sales_03",
+    "created_at": "2025-08-02 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-08-02 08:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-02 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "杨帆",
+    "contact_title": "电商负责人",
+    "company": "星联电子有限公司",
+    "city": "西安",
+    "industry": "美妆",
+    "business_unit": "进出口产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "134****6237",
+    "phone_raw": "13435596237",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_06",
+    "created_by": "sales_06",
+    "created_at": "2025-08-03 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-08-03 06:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-03 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "channel": "生态伙伴大会",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "李娜",
+    "contact_title": "采购总监",
+    "company": "美联电子有限公司",
+    "city": "苏州",
+    "industry": "智能通讯",
+    "business_unit": "供应链数智中心",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "139****8266",
+    "phone_raw": "13993108266",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-08-04 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-08-04 04:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-04 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "赵敏",
+    "contact_title": "物流经理",
+    "company": "创华服饰有限公司",
+    "city": "重庆",
+    "industry": "消费电子",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "194****4673",
+    "phone_raw": "19453954673",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-08-05 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-08-05 02:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-05 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "孙浩",
+    "contact_title": "供应链总监",
+    "company": "美联供应链有限公司",
+    "city": "上海",
+    "industry": "智能通讯",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "193****6553",
+    "phone_raw": "19328426553",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "admin",
+    "created_at": "2025-08-06 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-08-06 00:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-06 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "张伟",
+    "contact_title": "运营副总",
+    "company": "星华电子有限公司",
+    "city": "杭州",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "187****2331",
+    "phone_raw": "18702332331",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "admin",
+    "created_at": "2025-08-06 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-08-06 22:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-06 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "王磊",
+    "contact_title": "运营副总",
+    "company": "创美电子有限公司",
+    "city": "青岛",
+    "industry": "鞋服",
+    "business_unit": "行业营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "171****6040",
+    "phone_raw": "17106556040",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-08-07 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-08-07 20:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-07 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "赵敏",
+    "contact_title": "采购总监",
+    "company": "联智供应链有限公司",
+    "city": "杭州",
+    "industry": "智能通讯",
+    "business_unit": "行业营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "193****7172",
+    "phone_raw": "19330997172",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_02",
+    "created_by": "admin",
+    "created_at": "2025-08-08 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-08-08 18:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-08 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "张伟",
+    "contact_title": "供应链总监",
+    "company": "智达科技有限公司",
+    "city": "西安",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "197****0407",
+    "phone_raw": "19740190407",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-08-09 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-08-09 16:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-09 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "孙浩",
+    "contact_title": "采购总监",
+    "company": "星云贸易有限公司",
+    "city": "成都",
+    "industry": "鞋服",
+    "business_unit": "行业营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "186****5287",
+    "phone_raw": "18621475287",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-08-10 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-08-10 14:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-10 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "channel": "生态伙伴大会",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "陈晨",
+    "contact_title": "总经理",
+    "company": "云创科技有限公司",
+    "city": "北京",
+    "industry": "鞋服",
+    "business_unit": "行业营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "196****7939",
+    "phone_raw": "19622517939",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "admin",
+    "created_at": "2025-08-11 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-08-11 12:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-11 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "陈晨",
+    "contact_title": "物流经理",
+    "company": "联美科技有限公司",
+    "city": "南京",
+    "industry": "美妆",
+    "business_unit": "供应链数智中心",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "159****5280",
+    "phone_raw": "15923935280",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-08-12 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-08-12 10:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-12 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "杨帆",
+    "contact_title": "总经理",
+    "company": "创华商贸有限公司",
+    "city": "北京",
+    "industry": "其他行业",
+    "business_unit": "行业营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "186****5941",
+    "phone_raw": "18671855941",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "admin",
+    "created_at": "2025-08-13 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-08-13 08:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-13 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "channel": "生态伙伴大会",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "赵敏",
+    "contact_title": "电商负责人",
+    "company": "创星贸易有限公司",
+    "city": "武汉",
+    "industry": "鞋服",
+    "business_unit": "供应链数智中心",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "195****0492",
+    "phone_raw": "19560940492",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "终止",
+    "assigned_to": "sales_03",
+    "created_by": "sales_03",
+    "created_at": "2025-08-14 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-08-14 06:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-14 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "李娜",
+    "contact_title": "采购总监",
+    "company": "美云商贸有限公司",
+    "city": "重庆",
+    "industry": "鞋服",
+    "business_unit": "商流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "195****5283",
+    "phone_raw": "19594025283",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_04",
+    "created_by": "admin",
+    "created_at": "2025-08-15 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-08-15 04:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-15 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "杨帆",
+    "contact_title": "供应链总监",
+    "company": "联智贸易有限公司",
+    "city": "苏州",
+    "industry": "鞋服",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "135****1250",
+    "phone_raw": "13524951250",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-08-16 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-08-16 02:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-16 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "channel": "生态伙伴大会",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "杨帆",
+    "contact_title": "电商负责人",
+    "company": "智云贸易有限公司",
+    "city": "广州",
+    "industry": "消费电子",
+    "business_unit": "商流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "159****8715",
+    "phone_raw": "15933468715",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_04",
+    "created_by": "sales_04",
+    "created_at": "2025-08-17 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-08-17 00:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-17 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "channel": "行业展会-CITE电子展",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "王磊",
+    "contact_title": "电商负责人",
+    "company": "优优实业有限公司",
+    "city": "西安",
+    "industry": "消费电子",
+    "business_unit": "商流产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "159****4954",
+    "phone_raw": "15916274954",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_04",
+    "created_by": "admin",
+    "created_at": "2025-08-17 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-08-17 22:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-17 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "channel": "生态势能-创新中心到访",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "王磊",
+    "contact_title": "采购总监",
+    "company": "美优实业有限公司",
+    "city": "西安",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "194****2200",
+    "phone_raw": "19447042200",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-08-18 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-08-18 20:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-18 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "陈晨",
+    "contact_title": "采购总监",
+    "company": "优华科技有限公司",
+    "city": "成都",
+    "industry": "美妆",
+    "business_unit": "商流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "176****8834",
+    "phone_raw": "17644748834",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_04",
+    "created_by": "sales_04",
+    "created_at": "2025-08-19 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-08-19 18:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-19 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "channel": "生态伙伴大会",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "赵敏",
+    "contact_title": "采购总监",
+    "company": "达盛科技有限公司",
+    "city": "南京",
+    "industry": "消费电子",
+    "business_unit": "供应链数智中心",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "137****0225",
+    "phone_raw": "13760360225",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_03",
+    "created_by": "sales_03",
+    "created_at": "2025-08-20 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-08-20 16:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-20 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "channel": "生态势能-创新中心到访",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "王磊",
+    "contact_title": "总经理",
+    "company": "优美供应链有限公司",
+    "city": "青岛",
+    "industry": "鞋服",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "196****2777",
+    "phone_raw": "19610702777",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "终止",
+    "assigned_to": "sales_01",
+    "created_by": "admin",
+    "created_at": "2025-08-21 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-08-21 14:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-21 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "孙浩",
+    "contact_title": "运营副总",
+    "company": "盛达电子有限公司",
+    "city": "成都",
+    "industry": "智能通讯",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "133****2797",
+    "phone_raw": "13366012797",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-08-22 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-08-22 12:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-22 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "张伟",
+    "contact_title": "电商负责人",
+    "company": "联美供应链有限公司",
+    "city": "上海",
+    "industry": "美妆",
+    "business_unit": "供应链数智中心",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "178****0875",
+    "phone_raw": "17828960875",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_03",
+    "created_by": "sales_03",
+    "created_at": "2025-08-23 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-08-23 10:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-23 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "channel": "生态势能-创新中心到访",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "王磊",
+    "contact_title": "物流经理",
+    "company": "美达电子有限公司",
+    "city": "天津",
+    "industry": "鞋服",
+    "business_unit": "供应链数智中心",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "178****3091",
+    "phone_raw": "17877103091",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_03",
+    "created_by": "sales_03",
+    "created_at": "2025-08-24 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-08-24 08:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-24 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "李娜",
+    "contact_title": "物流经理",
+    "company": "盛创供应链有限公司",
+    "city": "宁波",
+    "industry": "消费电子",
+    "business_unit": "行业营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "182****0786",
+    "phone_raw": "18238460786",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-08-25 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-08-25 06:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-25 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "channel": "生态势能-创新中心到访",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "杨帆",
+    "contact_title": "总经理",
+    "company": "联星电子有限公司",
+    "city": "深圳",
+    "industry": "鞋服",
+    "business_unit": "进出口产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "192****4359",
+    "phone_raw": "19200344359",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_06",
+    "created_by": "sales_06",
+    "created_at": "2025-08-26 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-08-26 04:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-26 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "王磊",
+    "contact_title": "总经理",
+    "company": "星美科技有限公司",
+    "city": "西安",
+    "industry": "消费电子",
+    "business_unit": "商流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "153****8743",
+    "phone_raw": "15343248743",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-08-27 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-08-27 02:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-27 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "王磊",
+    "contact_title": "电商负责人",
+    "company": "达智实业有限公司",
+    "city": "北京",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "182****7642",
+    "phone_raw": "18265627642",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "终止",
+    "assigned_to": "sales_02",
+    "created_by": "admin",
+    "created_at": "2025-08-28 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-08-28 00:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-28 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "陈晨",
+    "contact_title": "电商负责人",
+    "company": "优云美妆有限公司",
+    "city": "杭州",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "155****4730",
+    "phone_raw": "15576954730",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-08-28 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-08-28 22:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-28 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "channel": "行业展会-CITE电子展",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "陈晨",
+    "contact_title": "采购总监",
+    "company": "盛盛商贸有限公司",
+    "city": "广州",
+    "industry": "其他行业",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "195****7862",
+    "phone_raw": "19573087862",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-08-29 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-08-29 20:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-29 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "杨帆",
+    "contact_title": "运营副总",
+    "company": "美盛贸易有限公司",
+    "city": "杭州",
+    "industry": "鞋服",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "171****7635",
+    "phone_raw": "17156027635",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "admin",
+    "created_at": "2025-08-30 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-08-30 18:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-30 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "channel": "行业展会-CBE美妆展",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "李娜",
+    "contact_title": "供应链总监",
+    "company": "优联科技有限公司",
+    "city": "武汉",
+    "industry": "美妆",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "192****4411",
+    "phone_raw": "19258214411",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "终止",
+    "assigned_to": "sales_05",
+    "created_by": "admin",
+    "created_at": "2025-08-31 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-08-31 16:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-08-31 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "杨帆",
+    "contact_title": "供应链总监",
+    "company": "华联贸易有限公司",
+    "city": "宁波",
+    "industry": "智能通讯",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "155****2708",
+    "phone_raw": "15514642708",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-09-01 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-09-01 14:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-01 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "channel": "生态势能-创新中心到访",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "陈晨",
+    "contact_title": "采购总监",
+    "company": "智优实业有限公司",
+    "city": "重庆",
+    "industry": "美妆",
+    "business_unit": "商流产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "152****6438",
+    "phone_raw": "15247746438",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_04",
+    "created_by": "sales_04",
+    "created_at": "2025-09-02 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-09-02 12:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-02 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "channel": "生态伙伴大会",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "赵敏",
+    "contact_title": "总经理",
+    "company": "星云服饰有限公司",
+    "city": "上海",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "159****4803",
+    "phone_raw": "15996534803",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "admin",
+    "created_at": "2025-09-03 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-09-03 10:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-03 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "channel": "行业展会-CITE电子展",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "李娜",
+    "contact_title": "采购总监",
+    "company": "达盛科技有限公司",
+    "city": "西安",
+    "industry": "其他行业",
+    "business_unit": "商流产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "195****2013",
+    "phone_raw": "19590822013",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_04",
+    "created_by": "sales_04",
+    "created_at": "2025-09-04 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-09-04 08:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-04 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "张伟",
+    "contact_title": "运营副总",
+    "company": "联云商贸有限公司",
+    "city": "广州",
+    "industry": "鞋服",
+    "business_unit": "供应链数智中心",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "154****0915",
+    "phone_raw": "15412750915",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_03",
+    "created_by": "admin",
+    "created_at": "2025-09-05 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-09-05 06:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-05 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "channel": "生态势能-创新中心到访",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "张伟",
+    "contact_title": "采购总监",
+    "company": "优华商贸有限公司",
+    "city": "成都",
+    "industry": "鞋服",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "171****0118",
+    "phone_raw": "17172670118",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_01",
+    "created_by": "admin",
+    "created_at": "2025-09-06 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-09-06 04:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-06 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "李娜",
+    "contact_title": "运营副总",
+    "company": "联智科技有限公司",
+    "city": "成都",
+    "industry": "消费电子",
+    "business_unit": "进出口产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "134****8863",
+    "phone_raw": "13470228863",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "终止",
+    "assigned_to": "sales_06",
+    "created_by": "sales_06",
+    "created_at": "2025-09-07 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-09-07 02:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-07 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "孙浩",
+    "contact_title": "电商负责人",
+    "company": "智智贸易有限公司",
+    "city": "青岛",
+    "industry": "鞋服",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "159****7660",
+    "phone_raw": "15991617660",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-09-08 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-09-08 00:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-08 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "刘洋",
+    "contact_title": "总经理",
+    "company": "联星商贸有限公司",
+    "city": "宁波",
+    "industry": "其他行业",
+    "business_unit": "行业营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "173****6682",
+    "phone_raw": "17316456682",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-09-08 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-09-08 22:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-08 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "张伟",
+    "contact_title": "电商负责人",
+    "company": "联星贸易有限公司",
+    "city": "厦门",
+    "industry": "消费电子",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "154****9235",
+    "phone_raw": "15407209235",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "admin",
+    "created_at": "2025-09-09 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-09-09 20:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-09 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "王磊",
+    "contact_title": "采购总监",
+    "company": "优联服饰有限公司",
+    "city": "厦门",
+    "industry": "智能通讯",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "185****6661",
+    "phone_raw": "18515156661",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "终止",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-09-10 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-09-10 18:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-10 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "王磊",
+    "contact_title": "运营副总",
+    "company": "星联贸易有限公司",
+    "city": "上海",
+    "industry": "鞋服",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "135****0908",
+    "phone_raw": "13562360908",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-09-11 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-09-11 16:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-11 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "channel": "生态势能-创新中心到访",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "王磊",
+    "contact_title": "电商负责人",
+    "company": "优联实业有限公司",
+    "city": "北京",
+    "industry": "美妆",
+    "business_unit": "进出口产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "187****0047",
+    "phone_raw": "18747060047",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_06",
+    "created_by": "admin",
+    "created_at": "2025-09-12 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-09-12 14:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-12 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "李娜",
+    "contact_title": "电商负责人",
+    "company": "创联电子有限公司",
+    "city": "北京",
+    "industry": "美妆",
+    "business_unit": "进出口产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "183****1573",
+    "phone_raw": "18394801573",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_06",
+    "created_by": "sales_06",
+    "created_at": "2025-09-13 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-09-13 12:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-13 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "李娜",
+    "contact_title": "供应链总监",
+    "company": "联联商贸有限公司",
+    "city": "重庆",
+    "industry": "智能通讯",
+    "business_unit": "行业营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "181****5109",
+    "phone_raw": "18137365109",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-09-14 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-09-14 10:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-14 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "杨帆",
+    "contact_title": "物流经理",
+    "company": "优美电子有限公司",
+    "city": "苏州",
+    "industry": "消费电子",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "158****7330",
+    "phone_raw": "15829137330",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-09-15 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-09-15 08:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-15 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "张伟",
+    "contact_title": "电商负责人",
+    "company": "智优商贸有限公司",
+    "city": "天津",
+    "industry": "消费电子",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "173****8471",
+    "phone_raw": "17368018471",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-09-16 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-09-16 06:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-16 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "channel": "生态伙伴大会",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "刘洋",
+    "contact_title": "运营副总",
+    "company": "星优美妆有限公司",
+    "city": "上海",
+    "industry": "消费电子",
+    "business_unit": "供应链数智中心",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "178****4847",
+    "phone_raw": "17855954847",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_03",
+    "created_by": "admin",
+    "created_at": "2025-09-17 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-09-17 04:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-17 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "channel": "生态伙伴大会",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "杨帆",
+    "contact_title": "电商负责人",
+    "company": "美盛服饰有限公司",
+    "city": "天津",
+    "industry": "消费电子",
+    "business_unit": "行业营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "181****4587",
+    "phone_raw": "18194264587",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-09-18 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-09-18 02:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-18 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "channel": "行业展会-CBE美妆展",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "刘洋",
+    "contact_title": "总经理",
+    "company": "云智美妆有限公司",
+    "city": "厦门",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "159****5000",
+    "phone_raw": "15952225000",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-09-19 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-09-19 00:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-19 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "王磊",
+    "contact_title": "运营副总",
+    "company": "美美服饰有限公司",
+    "city": "武汉",
+    "industry": "鞋服",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "194****5351",
+    "phone_raw": "19496115351",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-09-19 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-09-19 22:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-19 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "李娜",
+    "contact_title": "供应链总监",
+    "company": "联美实业有限公司",
+    "city": "南京",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "189****3945",
+    "phone_raw": "18984053945",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-09-20 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-09-20 20:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-20 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "王磊",
+    "contact_title": "供应链总监",
+    "company": "创盛科技有限公司",
+    "city": "宁波",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "197****3497",
+    "phone_raw": "19786973497",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-09-21 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-09-21 18:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-21 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "刘洋",
+    "contact_title": "物流经理",
+    "company": "盛星贸易有限公司",
+    "city": "杭州",
+    "industry": "鞋服",
+    "business_unit": "供应链数智中心",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "152****0700",
+    "phone_raw": "15273910700",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_03",
+    "created_by": "admin",
+    "created_at": "2025-09-22 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-09-22 16:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-22 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "channel": "生态势能-创新中心到访",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "李娜",
+    "contact_title": "运营副总",
+    "company": "智达电子有限公司",
+    "city": "广州",
+    "industry": "智能通讯",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "172****0576",
+    "phone_raw": "17234400576",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-09-23 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-09-23 14:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-23 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "张伟",
+    "contact_title": "总经理",
+    "company": "美华服饰有限公司",
+    "city": "西安",
+    "industry": "鞋服",
+    "business_unit": "商流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "194****6271",
+    "phone_raw": "19462516271",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_04",
+    "created_by": "sales_04",
+    "created_at": "2025-09-24 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-09-24 12:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-24 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "陈晨",
+    "contact_title": "电商负责人",
+    "company": "星优美妆有限公司",
+    "city": "厦门",
+    "industry": "鞋服",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "136****4290",
+    "phone_raw": "13634764290",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-09-25 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-09-25 10:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-25 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "张伟",
+    "contact_title": "供应链总监",
+    "company": "优创实业有限公司",
+    "city": "南京",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "175****9309",
+    "phone_raw": "17586989309",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-09-26 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-09-26 08:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-26 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "杨帆",
+    "contact_title": "采购总监",
+    "company": "智联贸易有限公司",
+    "city": "成都",
+    "industry": "美妆",
+    "business_unit": "商流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "178****6275",
+    "phone_raw": "17871336275",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "终止",
+    "assigned_to": "sales_04",
+    "created_by": "sales_04",
+    "created_at": "2025-09-27 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-09-27 06:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-27 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "李娜",
+    "contact_title": "总经理",
+    "company": "星创商贸有限公司",
+    "city": "深圳",
+    "industry": "鞋服",
+    "business_unit": "供应链数智中心",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "183****0875",
+    "phone_raw": "18366200875",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_03",
+    "created_by": "admin",
+    "created_at": "2025-09-28 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-09-28 04:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-28 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "孙浩",
+    "contact_title": "运营副总",
+    "company": "优优服饰有限公司",
+    "city": "南京",
+    "industry": "鞋服",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "173****2812",
+    "phone_raw": "17303832812",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-09-29 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-09-29 02:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-29 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "channel": "生态伙伴大会",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "刘洋",
+    "contact_title": "运营副总",
+    "company": "联华科技有限公司",
+    "city": "杭州",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "195****7659",
+    "phone_raw": "19590947659",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-09-30 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-09-30 00:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-30 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "张伟",
+    "contact_title": "总经理",
+    "company": "创智服饰有限公司",
+    "city": "青岛",
+    "industry": "鞋服",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "184****9991",
+    "phone_raw": "18406819991",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-09-30 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-09-30 22:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-09-30 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "刘洋",
+    "contact_title": "物流经理",
+    "company": "盛星贸易有限公司",
+    "city": "武汉",
+    "industry": "鞋服",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "181****0149",
+    "phone_raw": "18154930149",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-10-01 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-10-01 20:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-01 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "李娜",
+    "contact_title": "供应链总监",
+    "company": "美创供应链有限公司",
+    "city": "厦门",
+    "industry": "其他行业",
+    "business_unit": "供应链数智中心",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "179****1278",
+    "phone_raw": "17986171278",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_03",
+    "created_by": "sales_03",
+    "created_at": "2025-10-02 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-10-02 18:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-02 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "赵敏",
+    "contact_title": "运营副总",
+    "company": "华华科技有限公司",
+    "city": "广州",
+    "industry": "消费电子",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "153****6772",
+    "phone_raw": "15313736772",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-10-03 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-10-03 16:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-03 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "王磊",
+    "contact_title": "物流经理",
+    "company": "达联电子有限公司",
+    "city": "武汉",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "195****7732",
+    "phone_raw": "19590687732",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-10-04 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-10-04 14:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-04 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "孙浩",
+    "contact_title": "电商负责人",
+    "company": "达星实业有限公司",
+    "city": "宁波",
+    "industry": "智能通讯",
+    "business_unit": "进出口产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "199****8954",
+    "phone_raw": "19989368954",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_06",
+    "created_by": "sales_06",
+    "created_at": "2025-10-05 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-10-05 12:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-05 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "陈晨",
+    "contact_title": "电商负责人",
+    "company": "华达实业有限公司",
+    "city": "杭州",
+    "industry": "消费电子",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "135****6709",
+    "phone_raw": "13547256709",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-10-06 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-10-06 10:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-06 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "王磊",
+    "contact_title": "运营副总",
+    "company": "达创电子有限公司",
+    "city": "宁波",
+    "industry": "美妆",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "137****3348",
+    "phone_raw": "13726553348",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-10-07 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-10-07 08:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-07 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "channel": "行业展会-CITE电子展",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "孙浩",
+    "contact_title": "物流经理",
+    "company": "创智商贸有限公司",
+    "city": "青岛",
+    "industry": "美妆",
+    "business_unit": "供应链数智中心",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "133****3117",
+    "phone_raw": "13304853117",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_03",
+    "created_by": "admin",
+    "created_at": "2025-10-08 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-10-08 06:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-08 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "王磊",
+    "contact_title": "运营副总",
+    "company": "云盛供应链有限公司",
+    "city": "西安",
+    "industry": "消费电子",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "196****2505",
+    "phone_raw": "19606382505",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-10-09 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-10-09 04:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-09 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "杨帆",
+    "contact_title": "运营副总",
+    "company": "联星实业有限公司",
+    "city": "深圳",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "155****9955",
+    "phone_raw": "15593559955",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-10-10 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-10-10 02:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-10 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "陈晨",
+    "contact_title": "物流经理",
+    "company": "云优供应链有限公司",
+    "city": "南京",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "194****1037",
+    "phone_raw": "19420511037",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-10-11 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-10-11 00:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-11 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "赵敏",
+    "contact_title": "采购总监",
+    "company": "联智服饰有限公司",
+    "city": "北京",
+    "industry": "鞋服",
+    "business_unit": "供应链数智中心",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "174****1489",
+    "phone_raw": "17409011489",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_03",
+    "created_by": "sales_03",
+    "created_at": "2025-10-11 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-10-11 22:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-11 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "channel": "生态伙伴大会",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "孙浩",
+    "contact_title": "供应链总监",
+    "company": "云盛服饰有限公司",
+    "city": "天津",
+    "industry": "美妆",
+    "business_unit": "供应链数智中心",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "188****4630",
+    "phone_raw": "18804344630",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "终止",
+    "assigned_to": "sales_03",
+    "created_by": "sales_03",
+    "created_at": "2025-10-12 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-10-12 20:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-12 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "刘洋",
+    "contact_title": "供应链总监",
+    "company": "华盛美妆有限公司",
+    "city": "西安",
+    "industry": "消费电子",
+    "business_unit": "供应链数智中心",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "198****5625",
+    "phone_raw": "19895525625",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_03",
+    "created_by": "admin",
+    "created_at": "2025-10-13 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-10-13 18:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-13 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "李娜",
+    "contact_title": "电商负责人",
+    "company": "智华电子有限公司",
+    "city": "武汉",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "178****7350",
+    "phone_raw": "17870257350",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "admin",
+    "created_at": "2025-10-14 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-10-14 16:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-14 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "杨帆",
+    "contact_title": "物流经理",
+    "company": "华美美妆有限公司",
+    "city": "苏州",
+    "industry": "鞋服",
+    "business_unit": "供应链数智中心",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "159****3317",
+    "phone_raw": "15911653317",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_03",
+    "created_by": "sales_03",
+    "created_at": "2025-10-15 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-10-15 14:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-15 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "张伟",
+    "contact_title": "采购总监",
+    "company": "优智服饰有限公司",
+    "city": "天津",
+    "industry": "美妆",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "155****0579",
+    "phone_raw": "15548700579",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-10-16 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-10-16 12:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-16 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 151,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "李娜",
+    "contact_title": "物流经理",
+    "company": "星优实业有限公司",
+    "city": "天津",
+    "industry": "消费电子",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "177****4411",
+    "phone_raw": "17709844411",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-10-17 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-10-17 10:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-17 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "杨帆",
+    "contact_title": "供应链总监",
+    "company": "优星电子有限公司",
+    "city": "北京",
+    "industry": "鞋服",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "159****7290",
+    "phone_raw": "15968457290",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-10-18 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-10-18 08:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-18 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 153,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "王磊",
+    "contact_title": "运营副总",
+    "company": "创创供应链有限公司",
+    "city": "上海",
+    "industry": "美妆",
+    "business_unit": "供应链数智中心",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "198****2709",
+    "phone_raw": "19824132709",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_03",
+    "created_by": "sales_03",
+    "created_at": "2025-10-19 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-10-19 06:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-19 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 154,
+    "channel": "生态势能-创新中心到访",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "刘洋",
+    "contact_title": "总经理",
+    "company": "星创美妆有限公司",
+    "city": "南京",
+    "industry": "美妆",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "156****2437",
+    "phone_raw": "15612662437",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "admin",
+    "created_at": "2025-10-20 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-10-20 04:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-20 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "杨帆",
+    "contact_title": "电商负责人",
+    "company": "云华贸易有限公司",
+    "city": "南京",
+    "industry": "鞋服",
+    "business_unit": "行业营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "191****9027",
+    "phone_raw": "19112279027",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-10-21 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-10-21 02:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-21 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 156,
+    "channel": "行业展会-CBE美妆展",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "李娜",
+    "contact_title": "电商负责人",
+    "company": "星联美妆有限公司",
+    "city": "深圳",
+    "industry": "鞋服",
+    "business_unit": "供应链数智中心",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "198****8611",
+    "phone_raw": "19855438611",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_03",
+    "created_by": "sales_03",
+    "created_at": "2025-10-22 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-10-22 00:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-22 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "孙浩",
+    "contact_title": "运营副总",
+    "company": "云云贸易有限公司",
+    "city": "苏州",
+    "industry": "美妆",
+    "business_unit": "商流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "195****6618",
+    "phone_raw": "19501176618",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_04",
+    "created_by": "admin",
+    "created_at": "2025-10-22 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-10-22 22:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-22 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 158,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "张伟",
+    "contact_title": "运营副总",
+    "company": "盛云电子有限公司",
+    "city": "广州",
+    "industry": "鞋服",
+    "business_unit": "商流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "137****1555",
+    "phone_raw": "13705771555",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_04",
+    "created_by": "sales_04",
+    "created_at": "2025-10-23 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-10-23 20:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-23 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 159,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "孙浩",
+    "contact_title": "总经理",
+    "company": "盛优科技有限公司",
+    "city": "南京",
+    "industry": "其他行业",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "158****4803",
+    "phone_raw": "15869784803",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-10-24 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-10-24 18:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-24 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 160,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "张伟",
+    "contact_title": "运营副总",
+    "company": "优星科技有限公司",
+    "city": "武汉",
+    "industry": "其他行业",
+    "business_unit": "进出口产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "185****3627",
+    "phone_raw": "18590483627",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-10-25 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-10-25 16:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-25 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 161,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "赵敏",
+    "contact_title": "物流经理",
+    "company": "美盛科技有限公司",
+    "city": "天津",
+    "industry": "鞋服",
+    "business_unit": "进出口产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "191****4859",
+    "phone_raw": "19178414859",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_06",
+    "created_by": "sales_06",
+    "created_at": "2025-10-26 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-10-26 14:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-26 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 162,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "赵敏",
+    "contact_title": "物流经理",
+    "company": "创优商贸有限公司",
+    "city": "武汉",
+    "industry": "智能通讯",
+    "business_unit": "供应链数智中心",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "182****3475",
+    "phone_raw": "18293253475",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_03",
+    "created_by": "admin",
+    "created_at": "2025-10-27 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-10-27 12:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-27 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 163,
+    "channel": "生态势能-创新中心到访",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "李娜",
+    "contact_title": "供应链总监",
+    "company": "盛创电子有限公司",
+    "city": "青岛",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "192****6714",
+    "phone_raw": "19242796714",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-10-28 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-10-28 10:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-28 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 164,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "赵敏",
+    "contact_title": "运营副总",
+    "company": "创云美妆有限公司",
+    "city": "南京",
+    "industry": "智能通讯",
+    "business_unit": "行业营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "175****6648",
+    "phone_raw": "17597146648",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-10-29 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-10-29 08:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-29 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "channel": "行业展会-CBE美妆展",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "张伟",
+    "contact_title": "供应链总监",
+    "company": "云美贸易有限公司",
+    "city": "重庆",
+    "industry": "鞋服",
+    "business_unit": "商流产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "131****3072",
+    "phone_raw": "13134593072",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_04",
+    "created_by": "admin",
+    "created_at": "2025-10-30 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-10-30 06:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-30 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "赵敏",
+    "contact_title": "采购总监",
+    "company": "云盛美妆有限公司",
+    "city": "厦门",
+    "industry": "其他行业",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "133****1292",
+    "phone_raw": "13362781292",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "终止",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-10-31 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-10-31 04:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-10-31 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "channel": "行业展会-CBE美妆展",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "杨帆",
+    "contact_title": "运营副总",
+    "company": "达联美妆有限公司",
+    "city": "杭州",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "194****4268",
+    "phone_raw": "19410594268",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-11-01 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-11-01 02:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-01 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 168,
+    "channel": "生态势能-创新中心到访",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "张伟",
+    "contact_title": "运营副总",
+    "company": "达智商贸有限公司",
+    "city": "苏州",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "184****0441",
+    "phone_raw": "18422660441",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-11-02 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-11-02 00:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-02 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 169,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "杨帆",
+    "contact_title": "电商负责人",
+    "company": "创创电子有限公司",
+    "city": "杭州",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "189****1263",
+    "phone_raw": "18943751263",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-11-02 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-11-02 22:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-02 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 170,
+    "channel": "行业展会-CBE美妆展",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "陈晨",
+    "contact_title": "电商负责人",
+    "company": "智优科技有限公司",
+    "city": "苏州",
+    "industry": "消费电子",
+    "business_unit": "进出口产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "183****7619",
+    "phone_raw": "18358737619",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_06",
+    "created_by": "sales_06",
+    "created_at": "2025-11-03 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-11-03 20:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-03 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 171,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "陈晨",
+    "contact_title": "供应链总监",
+    "company": "联美实业有限公司",
+    "city": "宁波",
+    "industry": "鞋服",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "155****1783",
+    "phone_raw": "15517061783",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-11-04 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-11-04 18:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-04 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 172,
+    "channel": "生态伙伴大会",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "赵敏",
+    "contact_title": "电商负责人",
+    "company": "达达科技有限公司",
+    "city": "宁波",
+    "industry": "美妆",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "151****7035",
+    "phone_raw": "15155337035",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-11-05 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-11-05 16:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-05 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 173,
+    "channel": "行业展会-CITE电子展",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "刘洋",
+    "contact_title": "采购总监",
+    "company": "云联服饰有限公司",
+    "city": "天津",
+    "industry": "鞋服",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "198****6824",
+    "phone_raw": "19877716824",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-11-06 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-11-06 14:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-06 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 174,
+    "channel": "行业展会-CITE电子展",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "孙浩",
+    "contact_title": "供应链总监",
+    "company": "达云商贸有限公司",
+    "city": "天津",
+    "industry": "其他行业",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "158****2940",
+    "phone_raw": "15896152940",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-11-07 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-11-07 12:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-07 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 175,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "杨帆",
+    "contact_title": "物流经理",
+    "company": "星联实业有限公司",
+    "city": "南京",
+    "industry": "智能通讯",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "175****2434",
+    "phone_raw": "17508732434",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-11-08 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-11-08 10:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-08 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 176,
+    "channel": "知识资产-白皮书下载",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "杨帆",
+    "contact_title": "采购总监",
+    "company": "华达美妆有限公司",
+    "city": "青岛",
+    "industry": "美妆",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "173****6480",
+    "phone_raw": "17318106480",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-11-09 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-11-09 08:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-09 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 177,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "陈晨",
+    "contact_title": "供应链总监",
+    "company": "云联美妆有限公司",
+    "city": "武汉",
+    "industry": "消费电子",
+    "business_unit": "行业营销部",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "197****9977",
+    "phone_raw": "19721849977",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "admin",
+    "created_at": "2025-11-10 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-11-10 06:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-10 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 178,
+    "channel": "行业展会-CITE电子展",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "陈晨",
+    "contact_title": "采购总监",
+    "company": "优优电子有限公司",
+    "city": "青岛",
+    "industry": "其他行业",
+    "business_unit": "商流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "186****7918",
+    "phone_raw": "18691247918",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-11-11 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-11-11 04:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-11 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 179,
+    "channel": "行业展会-CBE美妆展",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "张伟",
+    "contact_title": "运营副总",
+    "company": "华美科技有限公司",
+    "city": "厦门",
+    "industry": "消费电子",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "196****5659",
+    "phone_raw": "19624325659",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_05",
+    "created_by": "admin",
+    "created_at": "2025-11-12 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-11-12 02:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-12 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "李娜",
+    "contact_title": "电商负责人",
+    "company": "智华美妆有限公司",
+    "city": "苏州",
+    "industry": "消费电子",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "157****0736",
+    "phone_raw": "15777210736",
+    "follow_up": "客户对仓配方案感兴趣，下周回访",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-11-13 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "客户对仓配方案感兴趣，下周回访",
+        "created_at": "2025-11-13 00:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-13 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 181,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "张伟",
+    "contact_title": "总经理",
+    "company": "盛盛商贸有限公司",
+    "city": "北京",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "196****6510",
+    "phone_raw": "19618836510",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "admin",
+    "created_at": "2025-11-13 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-11-13 22:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-13 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 182,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "赵敏",
+    "contact_title": "供应链总监",
+    "company": "美美电子有限公司",
+    "city": "深圳",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "194****9477",
+    "phone_raw": "19407829477",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-11-14 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-11-14 20:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-14 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 183,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "李娜",
+    "contact_title": "物流经理",
+    "company": "创优美妆有限公司",
+    "city": "青岛",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "173****7751",
+    "phone_raw": "17387037751",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-11-15 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-11-15 18:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-15 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 184,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "李娜",
+    "contact_title": "采购总监",
+    "company": "创创实业有限公司",
+    "city": "北京",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "138****3382",
+    "phone_raw": "13801943382",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-11-16 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-11-16 16:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-16 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 185,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "杨帆",
+    "contact_title": "运营副总",
+    "company": "美盛科技有限公司",
+    "city": "深圳",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "136****8857",
+    "phone_raw": "13636718857",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-11-17 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-11-17 14:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-17 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 186,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "张伟",
+    "contact_title": "供应链总监",
+    "company": "联华美妆有限公司",
+    "city": "重庆",
+    "industry": "鞋服",
+    "business_unit": "供应链数智中心",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "131****0621",
+    "phone_raw": "13179830621",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_03",
+    "created_by": "sales_03",
+    "created_at": "2025-11-18 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-11-18 12:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-18 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 187,
+    "channel": "生态引入-交叉销售",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "刘洋",
+    "contact_title": "运营副总",
+    "company": "创盛供应链有限公司",
+    "city": "武汉",
+    "industry": "消费电子",
+    "business_unit": "商流产品营销部",
+    "need_description": "需要商流+物流一体化解决方案，降低综合履约成本",
+    "phone": "172****9624",
+    "phone_raw": "17274429624",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "终止",
+    "assigned_to": "sales_04",
+    "created_by": "sales_04",
+    "created_at": "2025-11-19 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-11-19 10:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-19 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 188,
+    "channel": "行业展会-CBE美妆展",
+    "owner_name": "赵强",
+    "owner_id": "sales_03",
+    "contact_name": "张伟",
+    "contact_title": "总经理",
+    "company": "创云贸易有限公司",
+    "city": "成都",
+    "industry": "美妆",
+    "business_unit": "供应链数智中心",
+    "need_description": "寻求进出口清关+海外仓一件代发全链路方案",
+    "phone": "136****2224",
+    "phone_raw": "13637722224",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "销售跟进中",
+    "assigned_to": "sales_03",
+    "created_by": "sales_03",
+    "created_at": "2025-11-20 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-11-20 08:00",
+        "created_by": "赵强"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-20 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 189,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "张伟",
+    "contact_title": "电商负责人",
+    "company": "星优实业有限公司",
+    "city": "深圳",
+    "industry": "消费电子",
+    "business_unit": "行业营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "189****8266",
+    "phone_raw": "18930598266",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-11-21 06:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-11-21 06:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-21 06:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 190,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "陈静",
+    "owner_id": "sales_05",
+    "contact_name": "赵敏",
+    "contact_title": "总经理",
+    "company": "达星美妆有限公司",
+    "city": "青岛",
+    "industry": "智能通讯",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "182****4489",
+    "phone_raw": "18299434489",
+    "follow_up": "首次接触，需进一步了解业务规模",
+    "status": "销售跟进中",
+    "assigned_to": "sales_05",
+    "created_by": "sales_05",
+    "created_at": "2025-11-22 04:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "首次接触，需进一步了解业务规模",
+        "created_at": "2025-11-22 04:00",
+        "created_by": "陈静"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-22 04:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 191,
+    "channel": "生态伙伴大会",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "王磊",
+    "contact_title": "电商负责人",
+    "company": "创联供应链有限公司",
+    "city": "上海",
+    "industry": "美妆",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "172****3497",
+    "phone_raw": "17265593497",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-11-23 02:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-11-23 02:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-23 02:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 192,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "陈晨",
+    "contact_title": "总经理",
+    "company": "智美电子有限公司",
+    "city": "武汉",
+    "industry": "其他行业",
+    "business_unit": "供应链数智中心",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "175****1502",
+    "phone_raw": "17577531502",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-11-24 00:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-11-24 00:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-24 00:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 193,
+    "channel": "知识资产-标杆案例集",
+    "owner_name": "王芳",
+    "owner_id": "sales_02",
+    "contact_name": "李娜",
+    "contact_title": "物流经理",
+    "company": "盛美供应链有限公司",
+    "city": "宁波",
+    "industry": "美妆",
+    "business_unit": "行业营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "182****9937",
+    "phone_raw": "18210909937",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "终止",
+    "assigned_to": "sales_02",
+    "created_by": "sales_02",
+    "created_at": "2025-11-24 22:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-11-24 22:00",
+        "created_by": "王芳"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-24 22:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 194,
+    "channel": "旗舰活动-智链神州大会",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "刘洋",
+    "contact_title": "运营副总",
+    "company": "盛智商贸有限公司",
+    "city": "广州",
+    "industry": "美妆",
+    "business_unit": "进出口产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "189****6463",
+    "phone_raw": "18936626463",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_06",
+    "created_by": "admin",
+    "created_at": "2025-11-25 20:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-11-25 20:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2026-05-21 09:42",
+        "user_name": "王刚",
+        "action": "跟进提醒",
+        "detail": "已向 周磊 发送跟进提醒（线索 #194 盛智商贸有限公司）"
+      },
+      {
+        "at": "2025-11-25 20:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 195,
+    "channel": "行业展会-WAIC世界人工智能大会",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "王磊",
+    "contact_title": "采购总监",
+    "company": "星创服饰有限公司",
+    "city": "南京",
+    "industry": "美妆",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "需要华东区域B2C仓配一体化方案，月发货量约5万单",
+    "phone": "182****6327",
+    "phone_raw": "18256696327",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-11-26 18:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-11-26 18:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2026-05-21 09:42",
+        "user_name": "王刚",
+        "action": "跟进提醒",
+        "detail": "已向 李明 发送跟进提醒（线索 #195 星创服饰有限公司）"
+      },
+      {
+        "at": "2025-11-26 18:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 196,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "刘洋",
+    "contact_title": "采购总监",
+    "company": "美智服饰有限公司",
+    "city": "北京",
+    "industry": "美妆",
+    "business_unit": "海外仓产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "173****4064",
+    "phone_raw": "17364774064",
+    "follow_up": "需求明确，正在准备报价",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-11-27 16:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "需求明确，正在准备报价",
+        "created_at": "2025-11-27 16:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-27 16:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 197,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "",
+    "owner_id": null,
+    "contact_name": "孙浩",
+    "contact_title": "物流经理",
+    "company": "创达电子有限公司",
+    "city": "杭州",
+    "industry": "其他行业",
+    "business_unit": "进出口产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "195****3732",
+    "phone_raw": "19507903732",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "待指派",
+    "assigned_to": null,
+    "created_by": "admin",
+    "created_at": "2025-11-28 14:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-11-28 14:00",
+        "created_by": "系统"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-28 14:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 198,
+    "channel": "生态势能-行业协会联动",
+    "owner_name": "周磊",
+    "owner_id": "sales_06",
+    "contact_name": "王磊",
+    "contact_title": "采购总监",
+    "company": "联星实业有限公司",
+    "city": "重庆",
+    "industry": "美妆",
+    "business_unit": "进出口产品营销部",
+    "need_description": "寻求跨境保税仓+干线运输组合服务，覆盖日韩市场",
+    "phone": "156****2794",
+    "phone_raw": "15614332794",
+    "follow_up": "已发送公司介绍资料，等待反馈",
+    "status": "已录入CRM（转为商机）",
+    "assigned_to": "sales_06",
+    "created_by": "sales_06",
+    "created_at": "2025-11-29 12:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已发送公司介绍资料，等待反馈",
+        "created_at": "2025-11-29 12:00",
+        "created_by": "周磊"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2025-11-29 12:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 199,
+    "channel": "生态引入-伙伴推荐",
+    "owner_name": "刘洋",
+    "owner_id": "sales_04",
+    "contact_name": "刘洋",
+    "contact_title": "运营副总",
+    "company": "盛智科技有限公司",
+    "city": "青岛",
+    "industry": "美妆",
+    "business_unit": "商流产品营销部",
+    "need_description": "需要冷链仓配服务，覆盖一二线城市次日达",
+    "phone": "184****2454",
+    "phone_raw": "18491932454",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "销售跟进中",
+    "assigned_to": "sales_04",
+    "created_by": "sales_04",
+    "created_at": "2025-11-30 10:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-11-30 10:00",
+        "created_by": "刘洋"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2026-05-21 15:21",
+        "user_name": "王刚",
+        "action": "跟进提醒",
+        "detail": "已向 刘洋 发送跟进提醒（线索 #199 盛智科技有限公司）"
+      },
+      {
+        "at": "2026-05-21 09:42",
+        "user_name": "王刚",
+        "action": "跟进提醒",
+        "detail": "已向 刘洋 发送跟进提醒（线索 #199 盛智科技有限公司）"
+      },
+      {
+        "at": "2025-11-30 10:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  },
+  {
+    "id": 200,
+    "channel": "行业展会-CITE电子展",
+    "owner_name": "李明",
+    "owner_id": "sales_01",
+    "contact_name": "赵敏",
+    "contact_title": "电商负责人",
+    "company": "优智服饰有限公司",
+    "city": "深圳",
+    "industry": "智能通讯",
+    "business_unit": "自营物流产品营销部",
+    "need_description": "希望搭建智能仓储WMS对接，实现库存实时可视",
+    "phone": "179****2047",
+    "phone_raw": "17992582047",
+    "follow_up": "已初步沟通，待安排方案演示",
+    "status": "终止",
+    "assigned_to": "sales_01",
+    "created_by": "sales_01",
+    "created_at": "2025-12-01 08:00",
+    "follow_up_records": [
+      {
+        "id": 1,
+        "content": "已初步沟通，待安排方案演示",
+        "created_at": "2025-12-01 08:00",
+        "created_by": "李明"
+      }
+    ],
+    "activity_log": [
+      {
+        "at": "2026-05-21 09:47",
+        "user_name": "王刚",
+        "action": "转化状态变更",
+        "detail": "销售跟进中 → 终止"
+      },
+      {
+        "at": "2026-05-21 09:47",
+        "user_name": "王刚",
+        "action": "跟进提醒",
+        "detail": "已向 李明 发送跟进提醒（线索 #200 优智服饰有限公司）"
+      },
+      {
+        "at": "2026-05-21 09:42",
+        "user_name": "王刚",
+        "action": "跟进提醒",
+        "detail": "已向 李明 发送跟进提醒（线索 #200 优智服饰有限公司）"
+      },
+      {
+        "at": "2025-12-01 08:00",
+        "user_name": "系统",
+        "action": "线索初始化",
+        "detail": "批量生成线索数据"
+      }
+    ]
+  }
+]
